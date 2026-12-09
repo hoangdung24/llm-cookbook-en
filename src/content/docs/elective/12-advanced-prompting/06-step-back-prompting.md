@@ -3,8 +3,6 @@ title: "Chapter 6: Step-back prompting"
 description: "This chapter explains step-back prompting, which first abstracts high-level concepts and principles, then reasons to the answer."
 ---
 
-# Chapter 6: Step-back prompting
-
 ## 1. Introduction
 ***
 
@@ -25,7 +23,7 @@ This chapter explains step-back prompting in detail. We explain the key principl
 
 Step-Back Prompting is an emerging prompt technique. It lets LLMs do an **abstraction**. From the abstraction the model gets high-level concepts and basic principles. It uses this background knowledge and these principles to reason and solve the problem, so it gives a more accurate answer. The motivation for Step-Back Prompting comes from this observation: many tasks we give LLMs are full of implicit and explicit details. When the model handles these tasks, it may have trouble retrieving the related facts.
 
-![Step-Back Prompting diagram](/images/nb/12-advanced-prompting/6-1.png)
+![Step-Back Prompting diagram](/images/nb/12-advanced-prompting/6-1.webp)
 
 Source of the figure above: https://cobusgreyling.medium.com/a-new-prompt-engineering-technique-has-been-introduced-called-step-back-prompting-b00e8954cacb
 
@@ -35,7 +33,7 @@ Step-Back Prompting is inspired by the human tendency to stop and reflect when w
 
 The Step-Back Prompting diagram, as the figure below shows:
 
-![Step-Back Prompting technique diagram](/images/nb/12-advanced-prompting/6-2.png)
+![Step-Back Prompting technique diagram](/images/nb/12-advanced-prompting/6-2.webp)
 
 **How Step-Back Prompting works**
 

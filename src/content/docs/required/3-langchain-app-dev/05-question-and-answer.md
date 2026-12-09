@@ -3,8 +3,6 @@ title: "Chapter 5: Question and answer over documents"
 description: "How to build a document question-answering system with embeddings, vector stores, and retrieval chains."
 ---
 
-# Chapter 5: Question and answer over documents
-
 Building a question-answering system that answers questions about a given document or set of documents is a very practical and effective use case. **Unlike relying only on model pretraining knowledge, this method can integrate a user's own data for a more personal and professional question-answering service**. For example, we can collect a company's internal documents, product manuals, and other text, and load them into a question-answering system. Then, when a user asks questions about these documents, the system can first retrieve the related information from the documents, then give it to the language model to generate an answer.
 
 This way, the language model not only uses its own general knowledge. It also uses the professional information in the external input documents to answer the user question. This clearly improves answer quality and fit. Building this kind of question-answering system on external documents lets the language model serve a specific scene better, instead of staying at a general level. This flexible way of using a language model is worth promoting in real use.
@@ -225,7 +223,7 @@ With LangChain we build a retrieval question-answering chain to answer questions
     - Refine: used to loop over many documents. It is actually iterative, and it builds on the answer of the earlier document. It is a good fit for merging information and building an answer step by step over time. Because it depends on the result of the earlier call, it usually takes longer and needs about as many calls as Map Reduce.
     - Map Re-rank: make a single language model call for each document and ask it to return a score. Pick the highest score. This depends on the language model knowing what the score should be. You need to tell it that if it relates to the document, it should be a high score, and tune the instructions there. It can process them in a batch fairly fast, but it costs more.
   
-![](/images/docs/C3/3_additional%20methods.png)
+![Figure 3.5 The retrieval question-answering chain](/images/docs/C3/3_additional%20methods.webp)
 <div align='center'>Figure 3.5 The retrieval question-answering chain</div>
   
 - `retriever`: the retriever.

@@ -3,8 +3,6 @@ title: "Chapter 7: Check Outputs"
 description: "How to check model output for harmful content and for correct use of product information."
 ---
 
-# Chapter 7: Check outputs
-
 As we go deeper into this book, this chapter shows you how to evaluate the output that a system generates. In any setting, an automated flow or another context, we must check the quality, relevance, and safety of the output before we show it to a user. This keeps our feedback accurate and fitting. We learn how to use the Moderation API to evaluate output, and we look closely at how an extra prompt can raise the quality check of the model before it shows output.
 
 ## 1. Check for harmful content

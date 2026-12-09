@@ -3,8 +3,6 @@ title: "Chapter 2: Measuring Weights and Biases (W&B)"
 description: "Add Weights & Biases tracking to a training script and compare runs in the W&B dashboard."
 ---
 
-# Chapter 2: Measuring Weights and Biases (W&B)
-
 In this section, we learn how to measure weights and biases in machine learning training code. Many things can go wrong when we train a machine learning model. wandb helps us monitor, debug, and evaluate our pipeline.
 With just a few lines of code, we can monitor metrics, CPU, and GPU. We can version-control our code, reproduce model checkpoints, and visualize predictions in a centralized, interactive dashboard.
 We can evaluate models, discuss bugs, and present progress with configurable reports.
@@ -36,7 +34,7 @@ wandb.finish()
 
 In this training script, we train a sprite classification model. A sprite is a small 16x16 pixel image. Our goal is to classify the sprite into one of five classes (one class is not drawn in the figure).
 
-![image.png](/images/E%20&%20D-2-sprite_sample.png)
+![image.png](/images/E%20&%20D-2-sprite_sample.webp)
 
 ```python
 # Import the relevant libraries
@@ -185,7 +183,7 @@ wandb.login(anonymous="allow")
 
 The first login shows two pop-ups. In the first one, type 2. After you sign up, click the underlined URL, copy the API key, and paste it into the second pop-up. Then you are done.
 
-![1.png](/images/E%20&%20D-2-1.png)
+![1.png](/images/E%20&%20D-2-1.webp)
 
 ## 4. Hands-on Practice: Training the Model
 
@@ -198,13 +196,13 @@ train_model(config)
 ### 4.1 Sync the Run Results
 Sync this run. In the results above, click the link after Syncing run.
 
-![2.png](/images/E%20&%20D-2-2.png)
+![2.png](/images/E%20&%20D-2-2.webp)
 
 ### 4.2 Project Page
 
 We can also open the project page. Click the link after "View project at" in the results above. On this page we can see the related data.
 
-![3.png](/images/E%20&%20D-2-3.png)
+![3.png](/images/E%20&%20D-2-3.webp)
 
 At this point, `val_accuracy` is not high. We can try training longer or changing the learning rate to improve the model.
 
@@ -231,30 +229,30 @@ train_model(config)
 
 When we compare all the training runs, we notice that in 2 of the results the `train_loss` is very low and the `val_accuracy` is good.
 
-![4.png](/images/E%20&%20D-2-4.png)
+![4.png](/images/E%20&%20D-2-4.webp)
 
-![5.png](/images/E%20&%20D-2-5.png)
+![5.png](/images/E%20&%20D-2-5.webp)
 
 We can also view the results another way. Click Expand.
 
-![6.png](/images/E%20&%20D-2-6.png)
+![6.png](/images/E%20&%20D-2-6.webp)
 
 Here you can take related actions through the "three dots". Also, since we care about accuracy, click Columns, search for accuracy, and Pin it. When you return to the previous page, you can see the pinned data. Finally, click Collapse in the top right corner to exit this page.
 
-![7.png](/images/E%20&%20D-2-7.png)
+![7.png](/images/E%20&%20D-2-7.webp)
 
-![8.png](/images/E%20&%20D-2-8.png)
+![8.png](/images/E%20&%20D-2-8.webp)
 
-![9.png](/images/E%20&%20D-2-9.png)
+![9.png](/images/E%20&%20D-2-9.webp)
 
 We can also filter and sort.
 
-![10.png](/images/E%20&%20D-2-10.png)
+![10.png](/images/E%20&%20D-2-10.webp)
 
-![11.png](/images/E%20&%20D-2-11.png)
+![11.png](/images/E%20&%20D-2-11.webp)
 
 Finally, we can look at the training information for the best result.
 
-![12.png](/images/E%20&%20D-2-12.png)
+![12.png](/images/E%20&%20D-2-12.webp)
 
-![13.png](/images/E%20&%20D-2-13.png)
+![13.png](/images/E%20&%20D-2-13.webp)

@@ -1,9 +1,7 @@
 ---
-title: "Chapter 1: Introduction"
+title: "LangChain: Chat with Your Data: Chapter 1: Introduction"
 description: "What this course covers and how LangChain lets a language model answer with your own data."
 ---
-
-# Chapter 1: Introduction
 
 Welcome to "Part 4: Use LangChain to access personal data"!
 

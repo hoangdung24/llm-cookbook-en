@@ -1,5 +1,5 @@
 ---
-title: "Chapter 7: Conclusion"
+title: "Evaluating and Debugging: Chapter 7: Conclusion"
 description: "Summary of the Evaluating and Debugging Generative AI course and the key skills you gained."
 ---
 

@@ -3,8 +3,6 @@ title: "Chapter 4: Evaluating a Diffusion Model"
 description: "Sample a trained diffusion model, compare DDPM and DDIM samplers, and log results in a W&B table."
 ---
 
-# Chapter 4: Evaluating a Diffusion Model
-
 In this lab, we sample from the diffusion model we trained earlier.
 
 - We compare samples from the DDPM and DDIM samplers
@@ -28,7 +26,7 @@ import wandb
 wandb.login(anonymous="allow")
 ```
 
-![image.png](/images/nb/6-evaluating-debugging/4-1.png)
+![image.png](/images/nb/6-evaluating-debugging/4-1.webp)
 Use the API key of your wb account to connect to the wb website.
 
 Set up the DDPM noise scheduler and sampler (the same as in the diffusion course).
@@ -184,9 +182,9 @@ with wandb.init(project="dlai_sprite_diffusion",
     wandb.log({"samplers_table":table})
 ```
 
-![image.png](/images/nb/6-evaluating-debugging/4-2.png)
-![image.png](/images/nb/6-evaluating-debugging/4-3.png)
+![image.png](/images/nb/6-evaluating-debugging/4-2.webp)
+![image.png](/images/nb/6-evaluating-debugging/4-3.webp)
 On the wb website you can see the related visualization, and see the diffusion results of both DDPM and DDIM.
-![image.png](/images/nb/6-evaluating-debugging/4-4.png)
-![image.png](/images/nb/6-evaluating-debugging/4-5.png)
-![image.png](/images/nb/6-evaluating-debugging/4-6.png)
+![image.png](/images/nb/6-evaluating-debugging/4-4.webp)
+![image.png](/images/nb/6-evaluating-debugging/4-5.webp)
+![image.png](/images/nb/6-evaluating-debugging/4-6.webp)

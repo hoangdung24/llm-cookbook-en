@@ -1,9 +1,7 @@
 ---
-title: "Chapter 1: Introduction"
+title: "Advanced RAG: Chapter 1: Introduction"
 description: "This chapter introduces the course on building and evaluating advanced RAG applications with LLMs."
 ---
-
-# Chapter 1: Introduction
 
 This course looks in depth at how to use Retrieval-Augmented Generation (RAG) to let Large Language Models (LLMs) answer questions on the user's own data. The goal of this course is to present the key techniques and evaluation frameworks you need to build and run a high-quality RAG system.
 

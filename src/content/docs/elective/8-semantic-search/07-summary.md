@@ -1,9 +1,7 @@
 ---
-title: "Chapter 7: Summary"
+title: "Semantic Search: Chapter 7: Summary"
 description: "A short review of the main topics in this course, from keyword search to answer generation."
 ---
-
-# Chapter 7: Summary
 
 Let us quickly review the main content of this part:
 

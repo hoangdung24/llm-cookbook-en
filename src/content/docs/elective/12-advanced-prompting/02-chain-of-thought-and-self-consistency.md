@@ -3,14 +3,12 @@ title: "Chapter 2: Chain of thought and self-consistency"
 description: "This chapter explains chain of thought, zero-shot chain of thought, and self-consistency, with code examples."
 ---
 
-# Chapter 2: Chain of thought and self-consistency
-
 ## 1. Introduction
 ***
 
 In 2021, research on **prompt learning** took off. As early as 2020, OpenAI had already looked at how to use prompt learning to improve the reasoning ability of Large Language Models (LLMs) in a NeurIPS 2020 paper, [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165). The paper introduces three different prompt methods: Zero-shot, One-shot, and Few-shot, as the figure below shows.
 
-![Prompt Learning.png](/images/nb/12-advanced-prompting/2-1.png)
+![Prompt Learning.png](/images/nb/12-advanced-prompting/2-1.webp)
 
 **In prompt learning, the difference between Zero-shot, One-shot, and Few-shot is:**
 
@@ -85,11 +83,11 @@ def get_completions(llm_prompt, model_endpoint):
 
 The core of chain of thought (CoT) is **discrete prompt learning**. OpenAI studied how to generate a chain of thought in a NeurIPS 2022 paper, [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://openreview.net/forum?id=_VjQlMeSB_J): **a series of intermediate reasoning steps** that greatly improve the LLM's ability to do complex reasoning. The paper shows that this reasoning ability can appear naturally in a large enough language model through a simple method called "**chain of thought prompting**". This method gives some **examples of a chain of thought** in the prompt, as the figure below shows:
 
-![Chain of thought prompt process](/images/nb/12-advanced-prompting/2-2.png)
+![Chain of thought prompt process](/images/nb/12-advanced-prompting/2-2.webp)
 
 For a specific task, we need to design one or more chain of thought examples for chain of thought reasoning. This is in fact an application of in-context learning. As the figure below shows, these are examples of input, chain of thought, and output triples for some arithmetic, commonsense, and symbolic reasoning benchmarks.
 
-![Examples of input, chain of thought, and output triples for arithmetic, commonsense, and symbolic reasoning benchmarks](/images/nb/12-advanced-prompting/2-3.png)
+![Examples of input, chain of thought, and output triples for arithmetic, commonsense, and symbolic reasoning benchmarks](/images/nb/12-advanced-prompting/2-3.webp)
 
 Here are three more simple Chinese examples (kept in the original language):
 
@@ -110,11 +108,11 @@ Chain of thought prompting lets an LLM handle complex arithmetic, commonsense, a
 
 A NeurIPS 2022 paper by Kojima et al., [Large Language Models are Zero-Shot Reasoners](https://openreview.net/forum?id=e2TBb5y0yFf), proposes zero-shot chain of thought (Zero-shot Chain of Thought, **Zero-shot-CoT**). It extends the chain of thought prompting above and introduces a simple zero-shot prompt method. As the figure below shows, the researchers found that by adding "**Let's think step by step.**" to the end of the question, **the LLM can generate a chain of thought that solves the question**. From this chain of thought, the LLM can reason more accurately.
 
-![Zero-shot Cot.png](/images/nb/12-advanced-prompting/2-4.png)
+![Zero-shot Cot.png](/images/nb/12-advanced-prompting/2-4.webp)
 
 From a technical view, the full zero-shot chain of thought process has two independent prompt${/}$completion results. In the figure below, the top-left bubble forms a chain of thought. The top-right bubble receives the output of the first prompt (including the prompt itself) and extracts the answer from the chain of thought. The second prompt is a self-augmented prompt.
 
-![Zero-shot CoT process](/images/nb/12-advanced-prompting/2-5.png)
+![Zero-shot CoT process](/images/nb/12-advanced-prompting/2-5.webp)
 
 Zero-shot chain of thought is also effective at improving results on arithmetic, commonsense, and symbolic reasoning tasks. But it is sometimes less effective than the chain of thought prompt process. The extraction step usually needs to be task-specific, so the generalization ability of zero-shot chain of thought is not that strong. Kojima et al. tried many different zero-shot chain of thought prompts, such as "Let's solve this problem by splitting it into steps." or "Let's think about this logically." But they found that "Let's think step by step." was the most effective for their chosen tasks. Interested readers can read the experimental analysis in the paper.
 
@@ -293,7 +291,7 @@ Google proposed a new decoding strategy in an ICLR 2023 paper, [Self-Consistency
 
 As the figure below shows, the self-consistency method has three steps: (1) use an LLM with chain of thought prompting; (2) sample from the language model decoder to generate a set of different reasoning paths, in place of "greedy decoding" in CoT prompting; and (3) marginalize the reasoning paths and aggregate by choosing the most consistent answer in the final answer set.
 
-![Self-consistency](/images/nb/12-advanced-prompting/2-6.png)
+![Self-consistency](/images/nb/12-advanced-prompting/2-6.webp)
 
 **Self-consistency extends the chain of thought. It generates many chains of thought, not just one, and picks the final answer by majority vote.** Self-consistency uses one idea: a complex reasoning problem usually has one correct answer, but many different ways of thinking reach it. The implementation samples many different reasoning paths with few-shot CoT and picks the most consistent answer from the generated results.
 

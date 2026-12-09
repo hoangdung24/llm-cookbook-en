@@ -3,8 +3,6 @@ title: "Chapter 2: Advanced RAG pipeline"
 description: "This chapter builds a basic RAG pipeline, evaluates it with TruLens, and adds sentence window and auto-merging retrieval."
 ---
 
-# Chapter 2: Advanced RAG pipeline
-
 Next, import the `utils` toolkit that this course needs, then set the OpenAI API key.
 There are three ways to set the API key:
 1. Set `OPENAI_API_KEY` in the environment, then use `utils` to fetch it directly.

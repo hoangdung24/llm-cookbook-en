@@ -3,8 +3,6 @@ title: "Chapter 6: Transforming"
 description: "How to use a large language model to translate, change tone, convert formats, and fix spelling and grammar."
 ---
 
-# Chapter 6: Transforming
-
 A large language model has a strong text transforming ability. It can do many types of text transformation, such as multi-language translation, spelling correction, grammar adjustment, and format conversion. Using a language model for these transformations is one of its typical uses.
 
 In this chapter, we show how to call an API interface from code and use a language model for text transformation. Through the code examples, you learn the exact methods to convert input text into the output format you need.

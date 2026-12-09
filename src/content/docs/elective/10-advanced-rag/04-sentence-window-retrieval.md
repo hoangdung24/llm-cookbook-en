@@ -3,8 +3,6 @@ title: "Chapter 4: Sentence window retrieval"
 description: "This chapter shows how to build sentence window retrieval in LlamaIndex and evaluate window sizes 1 and 3 with TruLens."
 ---
 
-# Chapter 4: Sentence window retrieval
-
 ```python
 import warnings
 warnings.filterwarnings('ignore')

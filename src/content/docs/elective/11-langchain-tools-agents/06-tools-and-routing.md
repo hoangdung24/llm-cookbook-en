@@ -3,7 +3,7 @@ title: "Chapter 6: Tools and Routing"
 description: "How to define tools in LangChain, convert them to OpenAI functions, and route a question to the right tool."
 ---
 
-# Tools and Routing
+## Tools and Routing
 
  - [1. Set the OpenAI API key](#1-set-the-openai-api-key)
  - [2. Define tools with LangChain](#2-define-tools-with-langchain)
@@ -18,7 +18,7 @@ description: "How to define tools in LangChain, convert them to OpenAI functions
      - [3.3 The output parser](#33-the-output-parser)
  - [4. Summary](#4-summary)
 
-# 1. Set the OpenAI API key
+## 1. Set the OpenAI API key
 
 See the file `设置OpenAI_API_KEY.ipynb` for details.
 
@@ -35,7 +35,7 @@ API_KEY = os.getenv("API_KEY")
 BASE_URL = "https://api.siliconflow.cn/v1"
 ```
 
-# 2. Define tools with LangChain
+## 2. Define tools with LangChain
 
 ## 2.1 Define a Tool with a decorator
 
@@ -467,7 +467,7 @@ model.invoke("这三只宠物的名字叫什么？")
 model.invoke("告诉我id为42的宠物的消息")
 ```
 
-# 3. Routing
+## 3. Routing
 
 We show a function calling example that decides between two candidate functions.
 
@@ -603,7 +603,7 @@ chain.invoke({"input": "圣弗朗西斯科的天气现在怎么样？"})
 chain.invoke({"input": "什么是langchain?"})
 ```
 
-# 4. Summary
+## 4. Summary
 
 Let us summarize the complete call flow:
 

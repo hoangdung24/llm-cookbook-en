@@ -1,9 +1,7 @@
 ---
-title: "Chapter 8: Conclusion"
+title: "LangChain Tools and Agents: Chapter 8: Conclusion"
 description: "Summary of the course, from OpenAI function calling and LCEL to structured extraction and conversational agents."
 ---
-
-# Chapter 8: Conclusion
 
 The times move forward. This course brought the latest progress and features in AI: OpenAI function calling and the LangChain expression language.
 

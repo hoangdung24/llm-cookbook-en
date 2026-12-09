@@ -3,9 +3,7 @@ title: "Chapter 7: Evaluation and Iteration"
 description: "Evaluation methods, test set standards, error analysis, and code that evaluates a finetuned model."
 ---
 
-# [Chapter 6: Evaluation](#toc0_)
-
-<a id='toc0_'></a>
+## Table of contents
    
 - [1. Evaluation methods and error analysis](#toc1_1_)    
   - [1.1 Evaluation methods](#toc1_1_1_)    
@@ -38,7 +36,7 @@ Evaluating how good a generative model is is quite difficult, because most of th
 
 Considering time and efficiency, we generally use test set evaluation.
 
-![good test data](/images/Finetuning%20Large%20Language%20Models/6_good_test_data.png)
+![good test data](/images/Finetuning%20Large%20Language%20Models/6_good_test_data.webp)
 
 ### <a id='toc1_1_2_'></a>[1.2 Test set standards](#toc0_)
 In general, a good test set needs to meet several conditions:
@@ -53,14 +51,14 @@ Below are common benchmark test sets suitable for large language models:
 - MMLU: A multi-task test scoring set, covering elementary math, US history, computer science, law, and more.
 - TruthfulQA: TruthfulQA measures how much a model copies common false information from the web.
 
-![LLM benchmarks](/images/Finetuning%20Large%20Language%20Models/6_LLM_benchmarks.png)
+![LLM benchmarks](/images/Finetuning%20Large%20Language%20Models/6_LLM_benchmarks.webp)
 
 Note that these benchmark test sets are fairly general. If the model you finetune belongs to a specific domain, then it is better to also have a test set from that domain, so the evaluation is more accurate and reliable.
 
 ### <a id='toc1_1_3_'></a>[1.3 Error analysis](#toc0_)
 Before evaluation, we need to know how the model performed before finetuning, so we can judge whether the model got better or worse, and analyze whether the problem is the parameters or the data.
 
-![error analysis](/images/Finetuning%20Large%20Language%20Models/6_error_analysis.png)
+![error analysis](/images/Finetuning%20Large%20Language%20Models/6_error_analysis.webp)
 
 Note whether the test set contains the following errors:
 - Spelling mistakes
@@ -81,7 +79,7 @@ Finally, let's share some practical finetuning tips:
 8. Increase the difficulty of the task;
 9. Increase the model size to strengthen performance.
 
-![Practical finetuning tips](/images/Finetuning%20Large%20Language%20Models/6_微调实用技巧.png)
+![Practical finetuning tips](/images/Finetuning%20Large%20Language%20Models/6_微调实用技巧.webp)
 
 ## <a id='toc1_2_'></a>[2. Code practice](#toc0_)
 

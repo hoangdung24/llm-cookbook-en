@@ -3,7 +3,7 @@ title: "Chapter 7: Conversational Agent"
 description: "How to build a conversational agent step by step, add memory, and give it a chat interface."
 ---
 
-# Conversational agent
+## Conversational agent
 
  - [1. Set the OpenAI API key](#1-set-the-openai-api-key)
  - [2. Build the Agent step by step](#2-build-the-agent-step-by-step)
@@ -13,7 +13,7 @@ description: "How to build a conversational agent step by step, add memory, and 
  - [3. Create a chat bot](#3-create-a-chat-bot)
  - [4. English prompts](#4-english-prompts)
 
-# 1. Set the OpenAI API key
+## 1. Set the OpenAI API key
 
 See the file `设置OpenAI_API_KEY.ipynb` for details.
 
@@ -31,7 +31,7 @@ API_KEY = os.getenv("API_KEY")
 BASE_URL = "https://api.siliconflow.cn/v1"
 ```
 
-# 2. Build the Agent step by step
+## 2. Build the Agent step by step
 
 ## 2.1 Define tools and functions
 
@@ -398,7 +398,7 @@ agent_executor.invoke({"input": "我的名字是什么？"})
 agent_executor.invoke({"input": "圣弗朗西斯科现在的温度是多少？"})
 ```
 
-# 3. Create a chat bot
+## 3. Create a chat bot
 
 ```python
 # A custom tool (write your own)
@@ -530,9 +530,9 @@ dashboard
 
 The chat bot result looks like this:
 
-![](/images/chat_bot.png)
+![The chat bot dashboard showing the conversation result](/images/chat_bot.webp)
 
-# 4. English prompts
+## 4. English prompts
 
 Let us summarize the flow of building a chat bot:
 

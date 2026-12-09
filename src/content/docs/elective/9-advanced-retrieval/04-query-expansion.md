@@ -3,8 +3,6 @@ title: "Chapter 4: Query Expansion"
 description: "Improve retrieval with query expansion: expansion with generated answers and expansion with multiple queries."
 ---
 
-# Chapter 4: Query Expansion
-
 ## Contents
 - [4.1 - Expansion with generator answers](#41-expansion-with-generator-answers)
 - [4.2 - Expansion with multiple queries](#42-expansion-with-multiple-queries)
@@ -14,7 +12,7 @@ We will use the two examples "Expansion with generator answers" and "Expansion w
 
 ## 4.1  Expansion with generator answers
 
-![Expansion with generated answers.png](/images/elective-9/Expansion%20with%20generated%20answers.png)
+![Expansion with generated answers.png](/images/elective-9/Expansion%20with%20generated%20answers.webp)
 
 Let us understand how "Expansion with generator answers" works from the figure:
 
@@ -164,7 +162,7 @@ You can see the red `X` is our original query and the orange `X` is our query wi
 
 ## 4.2 Expansion with multiple queries
 
-![Expansion with multiple queries.png](/images/elective-9/Expansion%20with%20multiple%20queries.png)
+![Expansion with multiple queries.png](/images/elective-9/Expansion%20with%20multiple%20queries.webp)
 
 Let us understand how "Expansion with multiple queries" works from the figure:
 

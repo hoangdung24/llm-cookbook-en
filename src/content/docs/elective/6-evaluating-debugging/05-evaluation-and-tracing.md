@@ -3,8 +3,6 @@ title: "Chapter 5: LLM Evaluation and Tracing with W&B"
 description: "Evaluate LLM output with W&B tables, trace a chain, and trace a LangChain agent."
 ---
 
-# Chapter 5: LLM Evaluation and Tracing with W&B
-
 We explore three examples:
 1. Using the LLM API together with wandb tables
 2. Using a tracer to trace an LLM chain
@@ -16,7 +14,7 @@ In this section, we call an OpenAI large language model to generate names for ou
 
 In this case, we follow a simple workflow. First, we design the system and user prompt. Then we call the OpenAI API. As the API responds, we parse the result and record it with a wandb table.
 
-![1.png](/images/E%20&%20T-5-1.png)
+![1.png](/images/E%20&%20T-5-1.webp)
 
 ```python
 # Import the relevant libraries
@@ -162,11 +160,11 @@ run.finish()
 
 Open the URL on the second line of the results above, and add a cost column (token count * 0.0000015).
 
-![2.png](/images/E%20&%20T-5-2.png)
+![2.png](/images/E%20&%20T-5-2.webp)
 
-![3.png](/images/E%20&%20T-5-3.png)
+![3.png](/images/E%20&%20T-5-3.webp)
 
-![4.png](/images/E%20&%20T-5-4.png)
+![4.png](/images/E%20&%20T-5-4.webp)
 
 ## 2. Using a Tracer to Record More Complex Chains
 
@@ -174,7 +172,7 @@ How do we get more creative output? Let us design a large language chain that fi
 
 Our chain has two parts. The first step is to pick a virtual world, which we call World Picker. When we use this tool, we track several aspects, such as the input, output, start and end time, result, and whether the operation succeeded. Then we pass the output (the virtual world) to the next step in the chain, which generates a description. This step has another set of outputs and inputs, and their start and end time in the final result, which we track. Both steps are tracked as spans. They become part of the MyChain Trace, which lets us understand and analyze this workflow.
 
-![5.png](/images/E%20&%20T-5-5.png)
+![5.png](/images/E%20&%20T-5-5.webp)
 
 First we generate three worlds, and pick one at random.
 
@@ -399,11 +397,11 @@ wandb.finish()
 
 Open the URL on the second line of the results above and view the related results. Click World Picker and OpenAI, and you can see the corresponding process behind them.
 
-![6.png](/images/E%20&%20T-5-6.png)
+![6.png](/images/E%20&%20T-5-6.webp)
 
-![7.png](/images/E%20&%20T-5-7.png)
+![7.png](/images/E%20&%20T-5-7.webp)
 
-![8.png](/images/E%20&%20T-5-8.png)
+![8.png](/images/E%20&%20T-5-8.webp)
 
 ## 3. LangChain Agent
 
@@ -411,7 +409,7 @@ In the third scenario, we introduce an agent that can use tools like WorldPicker
 
 In contrast to a chain, where every step is pre-determined and fixed, an agent uses LLM reasoning to decide which steps to take or which tools to use. In the demo, we see that the agent is more unpredictable. It is less certain, so it is harder to debug, which makes a tracer very helpful. Besides the WorldPicker tool, this time we give the agent a new tool, NameValidator, to check whether a name is suitable.
 
-![9.png](/images/E%20&%20T-5-9.png)
+![9.png](/images/E%20&%20T-5-9.webp)
 
 ```python
 # Import the needed libraries
@@ -612,6 +610,6 @@ wandb.finish()
 
 Open the URL on the third line of the results above and view the results. Click the related sections, and you can see the corresponding process behind them.
 
-![10.png](/images/E%20&%20T-5-10.png)
+![10.png](/images/E%20&%20T-5-10.webp)
 
 **Note**: LLM output varies, so the result may not be the same every time.

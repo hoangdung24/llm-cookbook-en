@@ -3,8 +3,6 @@ title: "Chapter 2: Keyword search"
 description: "Learn keyword retrieval with Weaviate and the BM25 algorithm, and see its limits for question answering."
 ---
 
-# Chapter 2: Keyword search
-
 In this chapter, you will learn how to use keyword search and how to use a database to answer questions. Search is common in our daily life. It includes search engines, and it also includes search inside applications, such as Spotify, YouTube, or Google Maps. Companies and organizations also use keyword search or other search methods to search their internal files. Keyword search is the most common way to build a search system. Next, let us look at how a keyword search system works, and then at how language models improve these systems.
 
 In this chapter, we need the Weaviate and Cohere API keys.
@@ -333,7 +331,7 @@ Next let us look at **search** from a higher level.
 
 As the figure below shows, the main parts of search are the **Query**, the **Search System**, and the **Document Archive** that the search system can access. The search system returns a series of search results as a response, ordered by the relevance of the data in the archive to the query, from high to low.
 
-![Alt text](/images/elective-8/2-1.png)
+![Alt text](/images/elective-8/2-1.webp)
 
 If we look more closely, we can see the **Search System** as having two stages. The first stage is usually the **Retrieval** stage, and after it there is a stage called **Reranking**. Retrieval produces an initial ranking with some ranking algorithm, such as TF-IDF or BM25, but the order may not always fit the user intent best. Reranking is the process of ranking the results further, after Retrieval returns the initial ranking. Reranking can use many factors, such as semantic relevance, user preference, and domain-specific information. Reranking is usually necessary, because we want to include or bring in information beyond text relevance.
 
@@ -341,7 +339,7 @@ In addition, the first stage, Retrieval, usually needs an **Inverted Index**. Th
 
 In the figure below, we can see that the Inverted Index has two columns. One column is the keyword, and the other column is the ID of the documents that contain the keyword. This structure lets a search engine locate the documents that contain the user query word quickly, and it supports efficient information retrieval. In real applications, the Inverted Index also records the position information and the frequency of the term in the document.
 
-![Alt text](/images/elective-8/2-2.png)
+![Alt text](/images/elective-8/2-2.webp)
 
 When we enter query = "What color is the sky?", we can see in the Inverted Index that the word "color" matches document 804, and the word "sky" also matches document 804. So document 804 gets a high score in the first stage of retrieval.
 
@@ -351,10 +349,10 @@ As the figure below shows, suppose we query "Strong pain in the side of the head
 
 A language model (Language Model) can solve this problem. A language model can focus on keywords, and it can also consider the meaning of the sentences in the document. So it can find a document like this for the query.
 
-![Alt text](/images/elective-8/2-3.png)
+![Alt text](/images/elective-8/2-3.webp)
 
 A Language Model can improve both stages of search (Retrieval and Reranking). In the next lessons, we will learn how a language model improves search with Embedding.
 
-![Alt text](/images/elective-8/2-4.png)
+![Alt text](/images/elective-8/2-4.webp)
 
 Embedding is the topic of the next lesson. Then we will look at how Reranking works and how a Language Model improves it. At the end of this course, we will also look at how an LLM (large language model) generates a response from the earlier search steps.

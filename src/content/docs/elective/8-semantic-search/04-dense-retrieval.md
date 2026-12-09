@@ -3,8 +3,6 @@ title: "Chapter 4: Dense retrieval"
 description: "Use a vector database for semantic search, and build a semantic vector store from scratch."
 ---
 
-# Chapter 4: Dense retrieval
-
  - [1. Environment setup](#one)
  - [2. A vector database for semantic retrieval](#two)
      - [2.1 Basic queries](#two-one)
@@ -60,7 +58,7 @@ print(client.is_ready()) #检查服务是否已经连接
 ```
 
 ## 2. A vector database for semantic retrieval
-![4-1.png](/images/elective-8/4-1.png)
+![4-1.png](/images/elective-8/4-1.webp)
 
 As the figure shows, we query: "What is the capital of Canada?" (in Chinese: "加拿大的首都是什么？"). Suppose we have five possible answers or sentences. We can plot them as we did in the embeddings section. In the figure, sentences with similar meaning are close to each other. So if we plot these five sentences, we see that the sentences about the capitals of Canada and France are close to each other, and the sentences about colors are grouped in the upper right.
 
@@ -270,7 +268,7 @@ text_zh = """
 
 2. Chunk by paragraph. When you generate the embedding of a complete paragraph or document, it considers the whole context, and it can also consider the relations between the sentences and phrases in the text. This can produce a fuller vector representation, and it captures the wider meaning and theme of the text. But a larger input text size can bring in noise or weaken the importance of a single sentence or phrase, so it is hard to find an exact match at query time. Also, a long paragraph can still exceed the context limit.
 
-![4-2.png](/images/elective-8/4-2.png)
+![4-2.png](/images/elective-8/4-2.webp)
 
 As the figure shows, after chunking we map the query and the search content into the embedding space. We compare the similarity and the distance between the query and the search content, and we find the best answer.
 

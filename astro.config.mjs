@@ -110,6 +110,11 @@ export default defineConfig({
 				},
 			],
 		}),
-		sitemap(),
+		sitemap({
+			// Stamp each URL with its build time so crawlers can see freshness.
+			serialize(item) {
+				return { ...item, lastmod: new Date().toISOString() };
+			},
+		}),
 	],
 });

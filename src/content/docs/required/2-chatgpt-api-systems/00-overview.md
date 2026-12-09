@@ -3,7 +3,7 @@ title: "Course 2 overview: Building Systems with the ChatGPT API"
 description: "How to build a complete question-answering system with the ChatGPT API, step by step."
 ---
 
-# Part 2: Building a question-answering system with ChatGPT
+## Part 2: Building a question-answering system with ChatGPT
 
 ChatGPT made real intelligent question answering possible. Strong instruction understanding and natural language generation are the core of an LLM. They let an LLM think, act, and finish user tasks in a human-like way.
 With the ChatGPT API, we can build a real intelligent question-answering system quickly and easily. This raises "artificial stupidity" (人工智障, a joke name for weak AI) to real "artificial intelligence".

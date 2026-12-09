@@ -3,8 +3,6 @@ title: "Chapter 5: Cross-encoder re-ranking"
 description: "Score and reorder retrieval results by relevance with a cross-encoder, including long-tail and query-expansion cases."
 ---
 
-# Chapter 5: Cross-encoder re-ranking
-
 In this lesson, we use cross-encoder re-ranking to analyze the relevance of retrieved results. Re-ranking is a method that orders and scores results by their relevance to a specific query.
 
 ## 1. Underlying principles
@@ -13,13 +11,13 @@ In this lesson, we use cross-encoder re-ranking to analyze the relevance of retr
 
 After you get the retrieval results for a specific query, you pass the results into a re-ranking model together with the query. This gives the most relevant result the highest rank. In other words, the re-ranking model scores each result for the query, and the top-ranked result is the result most relevant to that query.
 
-![a4e6ab4f945e166e344eb6f026d1976.png](/images/elective-9/重排序原理图.png)
+![a4e6ab4f945e166e344eb6f026d1976.png](/images/elective-9/重排序原理图.webp)
 
 ### 1.2 Cross-encoder
 
 A BERT cross-encoder is a kind of sentence transformer. It takes the query and the document at the same time, passes them through a classifier that scores the query and each retrieved document, and finally outputs a score.
 
-![88aacf73702f305803f13d199a5bf58.png](/images/elective-9/交叉编码器运行原理图.png)
+![88aacf73702f305803f13d199a5bf58.png](/images/elective-9/交叉编码器运行原理图.webp)
 
 ## 2. Implementation
 

@@ -3,7 +3,7 @@ title: "Chapter 6: Chat with any LLM"
 description: "This chapter builds a Gradio chatbot that talks with any open source LLM and keeps the conversation context."
 ---
 
-# Chapter 6: Chat with any LLM! 💬
+## Chapter 6: Chat with any LLM! 💬
 
 In this last lesson, we will build an application that chats with an open source LLM. We will use one of the best open source models, Falcon 40B.
 
@@ -120,7 +120,7 @@ So basically, what we want to do is send the model our earlier question, its own
 
 So we will solve this problem. To do that, we will introduce a new Gradio component, the Gradio Chatbot.
 
-![math](/images/nb/5-gradio-apps/ch06_math.png)
+![math](/images/nb/5-gradio-apps/ch06_math.webp)
 
 ## Use `gr.Chatbot()` to help!
 
@@ -176,7 +176,7 @@ gr.close_all()
 demo.launch(share=True, server_port=int(os.environ['PORT2']))
 ```
 
-![math_with_template](/images/nb/5-gradio-apps/ch06_math_with_template.png)
+![math_with_template](/images/nb/5-gradio-apps/ch06_math_with_template.webp)
 
 We must format the chat prompt. Here we define this chat prompt formatting function.
 What we want to do here is include the chat history, so the LLM knows the context.
@@ -237,9 +237,9 @@ gr.close_all()
 demo.launch(share=True, server_port=int(os.environ['PORT3']))
 ```
 
-![animal](/images/nb/5-gradio-apps/ch06_animal.png)
+![animal](/images/nb/5-gradio-apps/ch06_animal.webp)
 
-![animal_in_context](/images/nb/5-gradio-apps/ch06_animal_in_context.png)
+![animal_in_context](/images/nb/5-gradio-apps/ch06_animal_in_context.webp)
 
 Now our chatbot should be able to answer follow-up questions.
 We can see that we send it the context. We send it the information, then ask it to complete. Once we enter another iteration loop, we send it our whole context, then ask it to complete. That is cool. But if we keep iterating like this, the model will hit the limit on the amount of information it can accept in one conversation, because we always give it more and more of the previous conversation.
@@ -326,11 +326,11 @@ with gr.Blocks() as demo:
     msg.submit(respond, inputs=[msg, chatbot, system], outputs=[msg, chatbot])
 ```
 
-![law_1](/images/nb/5-gradio-apps/ch06_law_1.png)
+![law_1](/images/nb/5-gradio-apps/ch06_law_1.webp)
 
-![law_2](/images/nb/5-gradio-apps/ch06_law_2.png)
+![law_2](/images/nb/5-gradio-apps/ch06_law_2.webp)
 
-![law_3](/images/nb/5-gradio-apps/ch06_law_3.png)
+![law_3](/images/nb/5-gradio-apps/ch06_law_3.webp)
 
 Here we have advanced options, including the system message, which can set the mode in which the LLM chats with you.
 So in the system message, you can say, for example, that you are a helpful assistant, or you can give it a specific tone, a specific voice. You can make it a little more fun or more serious. You can really tune the system message prompt over and over to see how it affects your message.

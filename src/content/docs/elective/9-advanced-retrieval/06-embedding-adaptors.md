@@ -3,8 +3,6 @@ title: "Chapter 6: Embedding Adaptors"
 description: "Train an embedding adaptor that transforms query embeddings so retrieval results match the query better."
 ---
 
-# Chapter 6: Embedding Adaptors
-
 ## Contents
 - [ 6.1 - Embedding Adaptors principles and preparation](#61-embedding-adaptors-principles-and-preparation)
 - [ 6.2 - Creating a dataset](#62-creating-a-dataset)
@@ -15,7 +13,7 @@ In this chapter, we learn to use Embedding Adaptors to improve query results.
 
 ## 6.1  Embedding Adaptors principles and preparation
 
-![Embedding Adapter.png](/images/elective-9/Embedding%20Adapter.png)
+![Embedding Adapter.png](/images/elective-9/Embedding%20Adapter.webp)
 
 Let us understand how Embedding Adaptors work from the figure:
 

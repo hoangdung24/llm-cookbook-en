@@ -1,9 +1,7 @@
 ---
-title: "Chapter 1: Introduction"
+title: "Gradio Apps: Chapter 1: Introduction"
 description: "This chapter introduces the Gradio course and shows how Gradio builds web demos for generative AI apps."
 ---
-
-# Chapter 1: Introduction
 
 **Author: Professor Andrew Ng**
 

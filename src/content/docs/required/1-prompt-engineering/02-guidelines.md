@@ -3,8 +3,6 @@ title: "Chapter 2: Guidelines"
 description: "The two key principles of prompt design: write clear and specific instructions, and give the model time to think."
 ---
 
-# Chapter 2: Guidelines
-
 How do you use a prompt to get the best performance from an LLM? First you must know the principles for prompt design. They are the base concepts that every developer must know. This chapter covers two key principles for efficient prompt design: **write clear and specific instructions**, and **give the model time to think**. These two points are very important for reliable interaction with a language model.
 
 First, a prompt must state the need clearly and provide enough context, so the language model understands your intent exactly. Think of it as explaining the human world to an alien in detail. A prompt that is too short often makes it hard for the model to grasp the exact task.

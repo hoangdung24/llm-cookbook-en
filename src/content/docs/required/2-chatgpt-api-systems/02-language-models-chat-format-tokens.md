@@ -3,8 +3,6 @@ title: "Chapter 2: Language Models, the Chat Format and Tokens"
 description: "How large language models work, how the chat format works, and how tokens shape output."
 ---
 
-# Chapter 2: Language Models, the Chat Format and Tokens
-
 In this chapter we share how a large language model (LLM) works, how it is trained, and how details like the tokenizer affect LLM output. We also present the chat format. This is a way to give a system message and a user message, and you will learn how to use this ability.
 
 ## 1. Language models
@@ -72,7 +70,7 @@ So a language model works with tokens, not raw words. This key detail has a stro
 
 ❗❗❗ For English input, one token usually matches 4 characters or three quarters of a word. For Chinese input, one token usually matches one word or half a word. Different models have different token limits. Note that the token limit is the **sum of the input prompt tokens and the output completion tokens**. So a longer input prompt leaves a lower upper bound for the completion. The token limit of ChatGPT3.5-turbo is 4096.
 
-![Tokens.png](/images/docs/C2/tokens.png)
+![Tokens.png](/images/docs/C2/tokens.webp)
 
 <div align='center'>Figure 2.2.1 Token example</div>
 
@@ -80,7 +78,7 @@ So a language model works with tokens, not raw words. This key detail has a stro
 
 A language model provides a special "chat format" that better uses its ability to understand and answer questions. This chapter covers how to use that format in detail.
 
-![Chat-format.png](/images/docs/C2/chat-format.png)
+![Chat-format.png](/images/docs/C2/chat-format.webp)
 
 <div align='center'>Figure 2.2.2 Chat format </div>
 

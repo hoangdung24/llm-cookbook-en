@@ -3,8 +3,6 @@ title: "Chapter 5: Emotion prompting"
 description: "This chapter explains emotion prompting, including tipping and EmotionPrompt, with code examples and results."
 ---
 
-# Chapter 5: Emotion prompting
-
 ## 1. Introduction
 ***
 
@@ -20,7 +18,7 @@ Article link: https://twitter.com/dotey/status/1752843141403550192
 
 The experiments ranged from 0.1 dollars to 1 million dollars, and each amount used the same prompt 5 times. They recorded the model output tokens and a quality score. They found a positive relation between the tip amount and model performance, but the relation is not linear. There are some fluctuations and complex factors.
 
-![Do more rewards mean better results?](/images/nb/12-advanced-prompting/5-1.png)
+![Do more rewards mean better results?](/images/nb/12-advanced-prompting/5-1.webp)
 
 1. First, a tip of 10 dollars gives the best value, and it even beats 100 dollars.
 2. Then, to raise the answer quality one more level, the base is 10,000 dollars, and more is better. To see an effect, you need at least 100,000 (10 个 W).
@@ -147,7 +145,7 @@ For an English prompt input, compared with the standard prompt, after adding a p
 
 EmotionPrompt is based on psychology theory and develops different sets of emotional stimulus prompts. The figure below shows this:
 
-![Emotion prompting](/images/nb/12-advanced-prompting/5-2.png)
+![Emotion prompting](/images/nb/12-advanced-prompting/5-2.webp)
 
 Each emotional stimulus is one sentence. It **can be added before or after the original prompt to form an emotional prompt** (EmotionPrompt).
 

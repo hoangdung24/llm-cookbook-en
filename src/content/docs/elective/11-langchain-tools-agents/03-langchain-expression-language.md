@@ -3,8 +3,6 @@ title: "Chapter 3: LangChain Expression Language"
 description: "How to use LCEL to build chains, with vector stores, binding, fallbacks, and the standard interfaces."
 ---
 
-# Chapter 3: LangChain Expression Language
-
 In this chapter we introduce the LangChain Expression Language (LCEL). LCEL is a new syntax and an important addition to the LangChain toolkit. It has many advantages that make working with LangChain and agents simpler and easier.
 
 1. LCEL provides async, batch, and stream support. This makes the code flexible, and the code can run quickly on different servers.
@@ -20,7 +18,7 @@ In this chapter we introduce the LangChain Expression Language (LCEL). LCEL is a
 
 In earlier courses we learned that LangChain provides components and chains that combine components to give the LLM more power. But the syntax was very complex. Here LCEL provides a pipe syntax that makes building a complex chain from basic components easy. We can build `Chain = prompt | LLM |OutputParser` with LangChain. We discuss the details below. A chain usually combines a large language model (LLM) with a prompt (Prompt). On that basis we can run a series of operations on text or data.
 
-![image.png](/images/LCEL.png)
+![image.png](/images/LCEL.webp)
 
 - [1. Simple chain](#1-simple-chain)
 - [2. A more complex chain](#2-a-more-complex-chain)

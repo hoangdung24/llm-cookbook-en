@@ -1,9 +1,7 @@
 ---
-title: "Chapter 7: Conclusion"
+title: "Gradio Apps: Chapter 7: Conclusion"
 description: "This chapter closes the course and points to the Gradio community and Hugging Face Spaces for deployment."
 ---
-
-# Chapter 7: Conclusion
 
 We hope this is only the start of your journey with Gradio.
 

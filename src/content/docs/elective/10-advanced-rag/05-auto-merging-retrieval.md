@@ -3,8 +3,6 @@ title: "Chapter 5: Auto-merging retrieval"
 description: "This chapter builds auto-merging retrieval with a hierarchical index and compares two-level and three-level structures with TruLens."
 ---
 
-# Chapter 5: Auto-merging retrieval
-
 In this course, we explore an advanced retrieval-aggregation (RAG) technique: auto-merging retrieval. This method solves a key problem you meet with traditional RAG. When retrieved chunks fill the language model (LLM) context, and those chunks are too fragmented, the coherence of the context suffers, especially when the chunks are small. To overcome this challenge, we use an auto-merging heuristic. It merges smaller chunks into larger parent chunks, which keeps the context coherent. Next, we explain how to implement this technique in detail, and show its use through a real case.
 
 First, we need to prepare the environment and import the necessary libraries. Note that we use the `warnings` library to ignore unnecessary warning messages so they do not disturb our work.

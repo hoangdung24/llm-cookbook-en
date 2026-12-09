@@ -3,8 +3,6 @@ title: "Chapter 4: Chains"
 description: "How to combine models and prompts into chains, including sequential and router chains."
 ---
 
-# Chapter 4: Chains
-
 Chains usually combine a large language model (LLM) with a prompt. With this, we can run a series of operations on text or data. A chain can take several inputs at once. For example, we can build a chain that takes user input, formats it with a prompt template, and then passes the formatted response to the LLM. We can build more complex chains by combining several chains, or by combining a chain with other components.
 
 ## 1. The LLM chain

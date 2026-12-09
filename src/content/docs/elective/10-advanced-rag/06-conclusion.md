@@ -1,9 +1,9 @@
 ---
-title: "Chapter 6: Conclusion"
+title: "Advanced RAG: Chapter 6: Conclusion"
 description: "This chapter wraps up the course and suggests next steps for retrieval, prompting, and evaluation work."
 ---
 
-# Chapter 6: Conclusion and outlook
+## Chapter 6: Conclusion and outlook
 
 Congratulations on finishing this course! We hope you now have the skills to build, evaluate, and iterate on your Retrieval-Augmented Generation (RAG) application so it is more ready for production. Whether you come from a data science or machine learning background, or from traditional software development, learning these core development principles is necessary. They make you a top AI engineer who can build robust large language model (LLM) software systems.
 

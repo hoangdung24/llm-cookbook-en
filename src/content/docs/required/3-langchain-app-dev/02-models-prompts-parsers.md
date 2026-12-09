@@ -3,7 +3,7 @@ title: "Chapter 2: Models, prompts, and parsers"
 description: "How to call a model directly and with LangChain, and how to build prompts and parse output."
 ---
 
-# Chapter 2: Models, prompts, and output parsers
+## Chapter 2: Models, prompts, and output parsers
 
 In this chapter we give a short introduction to some important LLM development concepts: models, prompts, and parsers. If you have fully studied the first two parts, these three concepts are familiar. But in LangChain, the definition and use of these three concepts differ a little from before. We still recommend that you read this chapter carefully to go deeper into LLM development. If you start directly from this part, this chapter is an even more important base.
 

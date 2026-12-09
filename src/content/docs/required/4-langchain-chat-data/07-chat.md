@@ -3,11 +3,9 @@ title: "Chapter 7: Chat"
 description: "Add memory and a conversational retrieval chain to build a chat bot for your documents."
 ---
 
-# Chapter 7: Chat
-
 Recall the whole work flow of retrieval augmented generation (RAG):
 
-![overview.jpeg](/images/docs/C4/overview.png)
+![overview.jpeg](/images/docs/C4/overview.webp)
 
 <div align='center'> Figure 4.7.1 RAG </div>
 
@@ -138,7 +136,7 @@ Its work flow is:
 
 4. The user can see the whole conversation flow in the UI.
 
-![](/images/docs/C4/Modular_components.png)
+![Figure 4.7.2 The conversational retrieval chain](/images/docs/C4/Modular_components.webp)
 
 <div align='center'> Figure 4.7.2 The conversational retrieval chain </div>
 
@@ -370,7 +368,7 @@ dashboard
 
 The screenshot below shows this bot in action:
 
-![](/images/docs/C4/ChatBot.png)
+![Figure 4.7.3 The chat bot](/images/docs/C4/ChatBot.webp)
 
 <div align='center'> Figure 4.7.3 The chat bot </div>
 

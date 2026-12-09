@@ -3,7 +3,7 @@ title: "Chapter 3: Classification"
 description: "How to classify customer service queries into primary and secondary categories and return the result as JSON."
 ---
 
-# Chapter 3: Check input, with classification
+## Chapter 3: Check input, with classification
 
 In this chapter we focus on why checking input matters. It affects the quality and safety of the whole system.
 

@@ -3,9 +3,7 @@ title: "Chapter 6: Training Process"
 description: "How to finetune a model in a few lines, set training arguments, train, and run the finetuned model."
 ---
 
-# Chapter 6: Training Process
-
-# Table of contents
+## Table of contents
 - [ 6.1 - Preface: a few lines of code to train lamini on GPU](#6.1)
 - [ 6.2 - Introduction to the EleutherAI/pythia models](#6.2)
 - [ 6.3 - Preparing the finetuning experiment](#6.3)
@@ -327,7 +325,7 @@ trainer.save_model(save_dir)
 print("Saved model to:", save_dir)
 ```
 
-![image.png](/images/nb/7-finetuning-llms/6-1.png)
+![image.png](/images/nb/7-finetuning-llms/6-1.webp)
 
 ```python
 finetuned_slightly_model = AutoModelForCausalLM.from_pretrained(save_dir, local_files_only=True)
@@ -432,9 +430,9 @@ model.train(is_public=True) # -> returns an ID, dashboard, and chat interface
 
 Follow the link above. The training can take a few minutes. You may need to refresh the URL to detect the change from 'In Progress' to 'Completed'
 
-![image.png](/images/nb/7-finetuning-llms/6-2.png)
+![image.png](/images/nb/7-finetuning-llms/6-2.webp)
 
-![image.png](/images/nb/7-finetuning-llms/6-3.png)
+![image.png](/images/nb/7-finetuning-llms/6-3.webp)
 
 <a name='6.5'></a>
 ## 6.5 Appendix

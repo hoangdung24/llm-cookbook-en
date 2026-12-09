@@ -3,8 +3,6 @@ title: "Chapter 7: Expanding"
 description: "How to generate a custom customer email with a large language model, and how the temperature parameter controls variety."
 ---
 
-# Chapter 7: Expanding
-
 **Text expanding** is an important use of a large language model. It takes a short text as input and generates a richer long text. This is a strong support for creation, but it can also be misused. So a developer must always remember their social duty and avoid harmful content.
 
 In this chapter, we learn **an example of automatic customer email generation with the OpenAI API**, used to **improve a customer service email from customer feedback**. We also introduce the "temperature" hyperparameter, which can **control the variety of the generated text**.

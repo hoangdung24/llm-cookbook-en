@@ -1,9 +1,7 @@
 ---
-title: "Chapter 1: Introduction"
+title: "LangChain Tools and Agents: Chapter 1: Introduction"
 description: "Overview of the course on functions, tools, and agents with LangChain, and what each chapter covers."
 ---
-
-# Chapter 1: Introduction
 
 Welcome to the course "Functions, Tools and Agents with LangChain". Let us start learning together.
 

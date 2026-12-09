@@ -3,8 +3,6 @@ title: "Chapter 7: Program-aided LLM"
 description: "This chapter explains PAL, which uses Python programs as intermediate reasoning steps, with code examples for math and color-object tasks."
 ---
 
-# Chapter 7: Program-aided LLM
-
 ## 1. Introduction
 ***
 
@@ -14,7 +12,7 @@ Luyu Gao et al. proposed **PAL: Program-aided Language Models** in a paper at [I
 
 This study proposes a new natural language reasoning method. **It uses a program as an intermediate reasoning step** (instead of a natural language chain of thought), and it outsources the solving and the computing to an external Python interpreter, instead of relying on the language model alone.
 
-![PAL: Program-aided Language Models](/images/nb/12-advanced-prompting/7-1.png)
+![PAL: Program-aided Language Models](/images/nb/12-advanced-prompting/7-1.webp)
 
 The results show: the researchers verified the effectiveness of PAL on 13 **math, symbolic, and algorithmic reasoning** tasks. They found that PAL beats larger language models such as PaLM-540B that use the popular "chain of thought" method on all tasks, and it reaches a new best accuracy on all tasks.
 
@@ -104,7 +102,7 @@ pal_chain.invoke(prompt_English, return_only_outputs=True)
 
 In the `langchain_experimental/pal_chain/math_prompt.py` source of `LangChain`, we can see a `Prompt template` designed for math problems. Its main purpose is to promote in-context learning by giving examples. As the figure below shows:
 
-![PAL math problem prompt template](/images/nb/12-advanced-prompting/7-2.png)
+![PAL math problem prompt template](/images/nb/12-advanced-prompting/7-2.webp)
 
 Github link: https://github.com/langchain-ai/langchain/blob/master/libs/experimental/langchain_experimental/pal_chain/math_prompt.py
 
@@ -143,7 +141,7 @@ pal_chain.invoke(prompt_English, return_only_outputs=True)
 
 In the `langchain_experimental/pal_chain/colored_object_prompt.py` source of `LangChain`, we can see a `Prompt template` designed for color object problems. Its main purpose is to promote in-context learning by giving examples. As the figure below shows:
 
-![PAL color object problem prompt template](/images/nb/12-advanced-prompting/7-3.png)
+![PAL color object problem prompt template](/images/nb/12-advanced-prompting/7-3.webp)
 
 Github link: https://github.com/langchain-ai/langchain/blob/master/libs/experimental/langchain_experimental/pal_chain/colored_object_prompt.py
 

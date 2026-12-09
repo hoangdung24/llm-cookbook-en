@@ -3,13 +3,11 @@ title: "Chapter 3: Iterative prompt development"
 description: "How to improve a prompt through iteration, using a product fact sheet and a marketing description as an example."
 ---
 
-# Chapter 3: Iterative prompt development
-
 When you develop a large language model application, it is hard to get a perfect prompt on the first try. The key is to have a **good iteration process** that keeps improving the prompt. A prompt may succeed more often than a trained machine learning model, but you still need many iterations to find the form that fits your application best.
 
 This chapter uses the example of generating marketing copy from a product fact sheet. It shows the idea of iterative prompt development. This is similar to the machine learning model development process that Andrew Ng demonstrates in the machine learning course: after you have an idea, you write code, get data, train the model, and look at the results. You analyze the errors to find the areas that fit, adjust the plan, and train again. Prompt development uses a similar loop, and it moves step by step toward the best result. To be specific, after you have the task idea, you write a first version of the prompt. Remember to be clear and to give the model enough time to think. Then you run it and check the result. If the result is not good, you analyze the reason, such as a prompt that is not clear enough or not enough thinking time. You make an improvement and run it again. After many loops, you find the prompt that fits your application.
   
-![1](/images/docs/C1/Iterative-Prompt-Develelopment.png)
+![1](/images/docs/C1/Iterative-Prompt-Develelopment.webp)
 
 <div align=center>Figure 1.3 Prompt iteration process </div>
 

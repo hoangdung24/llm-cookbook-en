@@ -3,8 +3,6 @@ title: "Chapter 6: Evaluation"
 description: "How to evaluate an LLM question-answering app with test sets, debug output, and an LLM judge."
 ---
 
-# Chapter 6: Evaluation
-
 Evaluation is a key part of checking the question-answering quality of a language model. Evaluation can check how well a language model answers questions on different documents and find its weak points. You can also compare different models and choose the best system. Also, regular evaluation can check for a drop in model quality. Evaluation usually has two goals:
 
 - Check whether the LLM app meets the acceptance standard.

@@ -3,8 +3,6 @@ title: "Chapter 2: Document loading"
 description: "Load documents from PDF files, YouTube audio, web pages, and Notion into a standard LangChain format."
 ---
 
-# Chapter 2: Document loading
-
 Personal data comes in many forms: PDF documents, videos, web pages, and more. LangChain can give a large language model access to personal data. The first step is to load and process the many different unstructured data files. In this chapter, we explain how to load documents, including PDF files, videos, and web pages. This is the first step to access personal data.
 
 Let us start with PDF documents.

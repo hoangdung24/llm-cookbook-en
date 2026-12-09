@@ -3,8 +3,6 @@ title: "Chapter 4: OpenAI Function Calling in LangChain"
 description: "How to use Pydantic to define OpenAI functions and call them from LangChain chains."
 ---
 
-# Chapter 4: OpenAI Function Calling in LangChain
-
  - [1. Set the OpenAI API key](#1-set-the-openai-api-key)
  - [2. Pydantic syntax](#2-pydantic-syntax)
      - [2.1 Create a simple Python class](#21-create-a-simple-python-class)
@@ -19,11 +17,11 @@ description: "How to use Pydantic to define OpenAI functions and call them from 
 
 For easier experiments, we use the SiliconFlow API for the examples below, so the code is modified too.
 
-# 1. Set the OpenAI API key
+## 1. Set the OpenAI API key
 
 See the file `设置OpenAI_API_KEY.ipynb` for details.
 
-# 2. Pydantic syntax
+## 2. Pydantic syntax
 
 Pydantic is Python's "data validation library".
 - It works with Python type annotations. But unlike static type checking, they are actively used at runtime for data validation and conversion.
@@ -105,7 +103,7 @@ obj = Class(
 obj
 ```
 
-# 3. Define an OpenAI function based on Pydantic
+## 3. Define an OpenAI function based on Pydantic
 
 ## 3.1 Build the OpenAI function
 
@@ -233,7 +231,7 @@ model_with_forced_function.invoke("你好!")
 model_with_function.invoke("你好!")
 ```
 
-# 4. Use functions
+## 4. Use functions
 
 Usually we use a chain to run the whole question and answer flow. Next we create a chain to run the function calling feature.
 
@@ -307,7 +305,7 @@ model_with_functions.invoke("找到泰勒·斯威夫特的三首歌？")
 model_with_functions.invoke("你好!")
 ```
 
-# 5. English prompts
+## 5. English prompts
 
 **3.1 Build the OpenAI function**
 

@@ -3,8 +3,6 @@ title: "Chapter 6: Finetuning a Language Model"
 description: "Fine-tune a small language model with Hugging Face and W&B, then watch the results live."
 ---
 
-# Chapter 6: Finetuning a Language Model
-
  - [1. Why finetuning a language model matters](#1-why-finetuning-a-language-model-matters)
  - [2. Finetuning a language model with Hugging Face](#2-finetuning-a-language-model-with-hugging-face)
      - [2.1  Data processing](#21-data-processing)
@@ -13,7 +11,7 @@ description: "Fine-tune a small language model with Hugging Face and W&B, then w
 
 ## 1. Why Finetuning a Language Model Matters
 
-![compare-method.png](/images/compare-method.png)
+![compare-method.png](/images/compare-method.webp)
 
 Training a language model from scratch takes a lot of time and resources. Evaluating these models also takes complex and resource-heavy work. So watch the training process closely, and use `checkpoint` to handle unexpected problems properly. A dashboard is a valuable tool. It shows the training progress and metrics, and it provides a `checkpoint` when needed. This helps you stay up to date on the model performance, and keeps training running smoothly.
 
@@ -157,11 +155,11 @@ During model training, we can view the results live by clicking the link. Over t
 
 For some very large language models, training can take days or even weeks. So a feature that lets you view the charts remotely is very helpful. This makes sure our model keeps improving, and uses GPU resources efficiently without waste.
 
-![charts.png](/images/charts.png)
+![charts.png](/images/charts.webp)
 
 | loss0| loss1 
 |:------:|:------:|
-| ![loss0](/images/loss0.png) | ![loss1](/images/loss1.png) |
+| ![loss0](/images/loss0.webp) | ![loss1](/images/loss1.webp) |
 
 After model training, we use the model to generate samples. We define some prompts and use them to generate backstories for our characters. Next, we create a new table to record the generated results. We call `model.generate` on each prompt to generate the matching text. We can pass various parameters here, such as `top_p` or the temperature coefficient (`temperature`), to guide the model generation. The generated results are added to the table, and finally logged in `wandb`.
 
@@ -197,4 +195,4 @@ We can view the prompts and the generated samples in the dashboard. From them we
 
 So, the next time you train or finetune a model, we hope you can use these tools to get better results faster.
 
-![tiny-generations.png](/images/tiny-generations.png)
+![tiny-generations.png](/images/tiny-generations.webp)

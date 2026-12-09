@@ -1,9 +1,7 @@
 ---
-title: "Chapter 1: Introduction"
+title: "Finetuning LLMs: Chapter 1: Introduction"
 description: "Welcome to the LLM finetuning course and a preview of prompt engineering versus finetuning."
 ---
-
-# Chapter 1: Introduction
 
 **Instructor: Professor Andrew Ng**
 

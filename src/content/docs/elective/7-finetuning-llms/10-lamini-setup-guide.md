@@ -12,11 +12,11 @@ Installing the `lamini` library is very simple. You only need to run the followi
 
 ## Registration
 Next we need to go to the [lamini website](https://www.lamini.ai/) to register an account and get an api key, before we can use all the features of the `lamini` library.
-![lamini website](/images/Finetuning%20Large%20Language%20Models/lamini官网.png)
+![lamini website](/images/Finetuning%20Large%20Language%20Models/lamini官网.webp)
 
 You can register an account with a Google email (the default) or another email. After registration, click `Account` in the top left of the website to see your api key and remaining quota.
 
-![lamini website](/images/Finetuning%20Large%20Language%20Models/lamini官网_apikey.png)
+![lamini website](/images/Finetuning%20Large%20Language%20Models/lamini官网_apikey.webp)
 
 ## Usage
 ### 1. Default way

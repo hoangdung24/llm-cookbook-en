@@ -3,7 +3,7 @@ title: "Course 4 overview: LangChain, chat with your data"
 description: "How to use LangChain to let a language model read and use your own data."
 ---
 
-# Part 4: Use LangChain to access personal data
+## Part 4: Use LangChain to access personal data
 
 In the age of big data, data has more and more value. Personal data is very important for building custom and personal services. To build a strong application that shows personal intelligence, **aligning the large model with personal data** is an important step. LangChain is a framework made for large model development. It gives you many tools and features, and one of them lets a large model access personal data.
 

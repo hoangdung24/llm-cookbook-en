@@ -3,7 +3,7 @@ title: "Chapter 5: Tagging and Extraction"
 description: "How to use function calling for tagging and extraction, with output parsers and a full text example."
 ---
 
-# Tagging and Extraction
+## Tagging and Extraction
 
  - [1. Set the OpenAI API key](#1-set-the-openai-api-key)
  - [2. Tagging](#2-tagging)
@@ -22,7 +22,7 @@ description: "How to use function calling for tagging and extraction, with outpu
 
 For easier experiments, we use the SiliconFlow API for the examples below, so the code is modified too.
 
-# 1. Set the OpenAI API key
+## 1. Set the OpenAI API key
 
 See the file `设置OpenAI_API_KEY.ipynb` for details.
 
@@ -39,7 +39,7 @@ API_KEY = os.getenv("API_KEY")
 BASE_URL = "https://api.siliconflow.cn/v1"
 ```
 
-# 2. Tagging
+## 2. Tagging
 
 What is `Tagging`:
 - The LLM is given a function description, chooses parameters from the input text, and generates a structured output that forms a function call.
@@ -157,7 +157,7 @@ tagging_chain = prompt | model_with_functions | JsonOutputToolsParser()
 tagging_chain.invoke({"input": "我爱langchain"})
 ```
 
-# 3. Extraction
+## 3. Extraction
 
 What is Extraction:
 - Extraction is similar to tagging, but used to extract several pieces of information.
@@ -257,7 +257,7 @@ extraction_chain = prompt | extraction_model | JsonOutputKeyToolsParser(key_name
 extraction_chain.invoke({"input": "乔30岁，他妈妈叫玛莎"})
 ```
 
-# 4. Application example
+## 4. Application example
 
 We can apply tagging to a larger body of text. For example, load a blog post and extract tag information from a subset of the text.
 
@@ -466,7 +466,7 @@ chain = prep | extraction_chain.map() | flatten
 chain.invoke(doc.page_content)
 ```
 
-# 5. English templates
+## 5. English templates
 
 **2.1 Create the Tagging function**
 

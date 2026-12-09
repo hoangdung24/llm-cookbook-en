@@ -3,8 +3,6 @@ title: "Chapter 4: ReAct, reasoning and acting"
 description: "This chapter explains the ReAct framework, which joins reasoning and acting, with code examples that use search and math tools."
 ---
 
-# Chapter 4: ReAct, reasoning and acting
-
 ## 1. Introduction
 ***
 
@@ -12,7 +10,7 @@ Large Language Models (LLMs) such as GPT-3.5 Turbo and GPT-4 already show strong
 
 ReAct was the first to answer this question: when these two basic abilities are joined, what happens?
 
-![image.png](/images/nb/12-advanced-prompting/4-1.png)
+![image.png](/images/nb/12-advanced-prompting/4-1.webp)
 
 Source of the figure above: https://react-lm.github.io/
 
@@ -274,7 +272,7 @@ print(f"\n生成结果-英文：\n{result_English}")
 
 We should point out that ReAct is not perfect. Sometimes many searches and calculations cause an error. While debugging, I met the following error:
 
-![ReAct error](/images/nb/12-advanced-prompting/4-2.png)
+![ReAct error](/images/nb/12-advanced-prompting/4-2.webp)
 
 Analysis of the lab results:
 - For the given question: "强化学习教程（蘑菇书）现在的价格是多少？如果我在此基础上降价 15% 卖出，应该如何定价？". The reasoning path should be: first find the exact price of the book, and only then compute the price with a 15% reduction.

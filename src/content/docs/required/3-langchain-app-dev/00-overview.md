@@ -3,7 +3,7 @@ title: "Course 3 overview: LangChain for LLM Application Development"
 description: "An introduction to the LangChain framework and the components you use to build LLM applications."
 ---
 
-# Part 3: Building applications with LangChain
+## Part 3: Building applications with LangChain
 
 In the first two parts, we learned the basic rules of large language models (Prompt Engineering) and how to build a complete question-answering system on ChatGPT. So we already know something about LLM application development. But even though LLMs are powerful and make application development much easier, building a complete application on an LLM is still a large task for a solo developer. LangChain was created for LLM development. LangChain is an open source framework made for LLM development. It uses many powerful LLM abilities and provides wrappers such as Chain, Agent, and Tool. With LangChain you can build applications easily and get the most out of an LLM. Today, using LangChain is one of the essential skills for LLM development.
 

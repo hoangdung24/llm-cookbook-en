@@ -1,9 +1,7 @@
 ---
-title: "Chapter 9: Summary"
+title: "Prompt Engineering: Chapter 9: Summary"
 description: "A short recap of the Prompt Engineering for Developers course and an invitation to build your own application."
 ---
-
-# Chapter 9: Summary
 
 **Congratulations on completing the first unit of this book.**
 

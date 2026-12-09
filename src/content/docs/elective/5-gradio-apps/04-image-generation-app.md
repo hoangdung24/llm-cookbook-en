@@ -3,17 +3,15 @@ title: "Chapter 4: Image generation app"
 description: "This chapter shows how to build a Gradio image generation app with Stable Diffusion, from a basic interface to advanced layouts."
 ---
 
-# Chapter 4: Image generation app
-
 ## 1. Background
 
 In this chapter, we will learn how to use Gradio to make a simple image generation app. As the figure below shows, we will use the Stable Diffusion model from the `diffusers` library (`runwayml\stable-diffusion-v1-5`). For example, if we enter "a red bird standing on the Space Needle (a building in Seattle, USA)", we get the output image on the right.
 
-![ch06_4_1_Diffusion_Model.PNG](/images/nb/5-gradio-apps/4-1.png)
+![ch06_4_1_Diffusion_Model.PNG](/images/nb/5-gradio-apps/4-1.webp)
 
 Unlike the image captioning task before, here we swap the input and output. As the figure below shows, we first enter the text on the right, then get the image on the left.
 
-![ch06_4_2_Text2Image.PNG](/images/nb/5-gradio-apps/4-2.png)
+![ch06_4_2_Text2Image.PNG](/images/nb/5-gradio-apps/4-2.webp)
 
 ## 2. Environment setup
 
@@ -120,7 +118,7 @@ demo.launch(share=True, server_port=int(os.environ['PORT1']))
 
 Run the code above and we get the GUI below. Note that the Stable Diffusion model we use does not support Chinese prompt input. Please use English for the Prompt, or you will not get the image you want.
 
-![ch06_4_3_Image_Generation_with_Stable_Diffusion_CN.png](/images/nb/5-gradio-apps/4-3.png)
+![ch06_4_3_Image_Generation_with_Stable_Diffusion_CN.png](/images/nb/5-gradio-apps/4-3.webp)
 
 ```python
 demo.close()
@@ -175,7 +173,7 @@ demo = gr.Interface(fn=generate,
 demo.launch(share=True, server_port=int(os.environ['PORT2']))
 ```
 
-![ch06_4_4_Advance.png](/images/nb/5-gradio-apps/4-4.png)
+![ch06_4_4_Advance.png](/images/nb/5-gradio-apps/4-4.webp)
 
 ```python
 demo.close()
@@ -210,7 +208,7 @@ gr.close_all()
 demo.launch(share=True, server_port=int(os.environ['PORT3']))
 ```
 
-![ch06_4_4_Advance_2.png](/images/nb/5-gradio-apps/4-5.png)
+![ch06_4_4_Advance_2.png](/images/nb/5-gradio-apps/4-5.webp)
 
 ```python
 demo.close()
@@ -247,11 +245,11 @@ gr.close_all()
 demo.launch(share=True, server_port=int(os.environ['PORT4']))
 ```
 
-![ch06_4_5_Advanced_Options_1.png](/images/nb/5-gradio-apps/4-6.png)
+![ch06_4_5_Advanced_Options_1.png](/images/nb/5-gradio-apps/4-6.webp)
 
 When we need these advanced options, we can expand them by clicking the small triangle on the right.
 
-![ch06_4_5_Advanced_Options_2.png](/images/nb/5-gradio-apps/4-7.png)
+![ch06_4_5_Advanced_Options_2.png](/images/nb/5-gradio-apps/4-7.webp)
 
 ```python
 gr.close_all()

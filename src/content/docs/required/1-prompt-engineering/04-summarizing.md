@@ -3,8 +3,6 @@ title: "Chapter 4: Summarizing"
 description: "How to use a large language model to summarize one product review or many reviews at once."
 ---
 
-# Chapter 4: Summarizing
-
 In this busy information age, Xiaoming is an eager developer who faces the challenge of a huge amount of text. He must study countless documents and papers to find the key information for his project, but the time is far too short. At his most stressed point, he finds the text summary feature of the large language model (LLM).
 
 This feature is like a lighthouse to Xiaoming. It lights the path through an ocean of information. The strong ability of the LLM is that it simplifies complex text and extracts the key points. This is a great help to him. He no longer spends a lot of time reading every document. He only asks the LLM to summarize them, and he gets the information he needs quickly.

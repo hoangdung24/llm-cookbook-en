@@ -3,30 +3,28 @@ title: "Chapter 4: Instruction Finetuning"
 description: "What instruction finetuning is, prompt templates, and an experiment that compares instruction-tuned and base models."
 ---
 
-# Chapter 4: Instruction Finetuning
-
 In this lesson you will learn instruction finetuning, a variant of finetuning that turned GPT-3 into chat GPT and gave it the ability to chat. Good, let's give chat ability to all models.
 
 Let's look closely at what instruction finetuning is. Instruction finetuning is one kind of finetuning. You can also complete many other tasks, such as reasoning, routing, and copilot work (that is, writing code, chatting, and creating different agents). But in particular, instruction finetuning (sometimes also called instruction tuning or instruction following LLMs) lets a model follow instructions and behave more like a chatbot.
 
 As we saw in chat GPT, this is a better user interface for interacting with the model. It is exactly this method that turned GPT-3 into chat GPT, and this greatly expanded the range of AI applications from a few researchers like me to millions of people.
 
-![What is instruction finetuning](/images/What%20is%20instruction%20finetuning.png)
+![What is instruction finetuning](/images/What%20is%20instruction%20finetuning.webp)
 
 For the instruction finetuning dataset, you can use a large amount of data that already exists online or is specific to a company. This data may be FAQ, customer support conversations, or Slack messages.
 
 So this is really a conversation dataset or an instruction response dataset. Of course, if you do not have data, that is not a problem. You can also use a prompt template to convert your data into a question answer pair format or an instruction response format. Here you can see how a README file might be converted into a question answer pair. You can also use another LLM to do this work. Stanford has a technique called Alpaca that can use chat GPT to do this work. Of course, you can also do this work with a workflow built from different open source models.
 
-![LLM data generation](/images/LLM%20data%20generation.png)
+![LLM data generation](/images/LLM%20data%20generation.webp)
 
 I think one of the coolest things about finetuning is that it can teach the model new behavior.
 You may have finetuning data about the fact that the capital of France is Paris. These are all easy to get question answer pairs. You can also extend this idea of question answering to data, where maybe the model was not given a finetuning dataset, but the model already learned this data during its existing pretraining step, and this may be the part about code. This is actually a finding in the ChatGPT paper: the model can now answer questions about code even though it did not study code before. Although during instruction finetuning it had no question answer pairs about code. This is because it is really expensive to have programmers label datasets, ask questions about code, and write code for them.
 
-![Instruction finetuning generalization](/images/Instruction%20finetuning%20generalization.png)
+![Instruction finetuning generalization](/images/Instruction%20finetuning%20generalization.webp)
 
 So the different steps of finetuning come down to data preparation, training, and evaluation. Of course, after you evaluate the model, you also need to prepare data again to improve the model. This is a very iterative process of improving the model. For instruction finetuning and other kinds of finetuning, data preparation is where the real difference is made. This is where you change the data. You adjust your data based on the specific type of finetuning and the specific task of finetuning. Training and evaluation are very similar.
 
-![Different types of finetuning](/images/Different%20types%20of%20finetuning.png)
+![Different types of finetuning](/images/Different%20types%20of%20finetuning.webp)
 
 Now let's move into the experiment, where you can see the Alpaca dataset used for instruction tuning. You will again compare an instruction-tuned model with a model that is not instruction-tuned. You will also see models of different sizes.
 

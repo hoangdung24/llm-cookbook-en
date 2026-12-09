@@ -1,9 +1,7 @@
 ---
-title: "Chapter 1: Introduction"
+title: "LangChain App Development: Chapter 1: Introduction"
 description: "How LangChain started and which core components you use to build LLM applications."
 ---
-
-# Chapter 1: Introduction
 
 Welcome to "Part 3: Building applications with LangChain"!
 

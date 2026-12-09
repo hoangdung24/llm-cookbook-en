@@ -1,9 +1,7 @@
 ---
-title: "Chapter 8: Conclusion"
+title: "LangChain App Development: Chapter 8: Conclusion"
 description: "A short recap of what you can build with LangChain and how to get started."
 ---
-
-# Chapter 8: Conclusion
 
 This unit's lessons covered a series of practices for building language model apps with LangChain, including handling user reviews, question answering over documents, and seeking external knowledge.
 

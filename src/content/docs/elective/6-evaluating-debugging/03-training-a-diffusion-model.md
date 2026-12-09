@@ -3,8 +3,6 @@ title: "Chapter 3: Training a Diffusion Model"
 description: "Train a diffusion model with W&B, log losses and samples, and save the model as an artifact."
 ---
 
-# Chapter 3: Training a Diffusion Model
-
 In this notebook, we use W&B to train a diffusion model. We use the Lab3 notebook from the ["How Diffusion Models Work"](https://www.deeplearning.ai/short-courses/how-diffusion-models-work/) course. We add:
 
 - logging of training loss and metrics
@@ -25,11 +23,11 @@ from utilities import * # some libraries that implement DDPM and DDIM
 import wandb
 ```
 
-![image.png](/images/nb/6-evaluating-debugging/3-1.png)
+![image.png](/images/nb/6-evaluating-debugging/3-1.webp)
 
 Suppose you want to build a text-to-image model. Your goal is to give it a piece of text, then give it a random image (for example a noise image). The model can then produce a realistic image that matches the text description. To reach this goal, the model first generates a realistic image, then corrects it based on your text description to produce the image you want. In this process, DDPM (Denoising Diffusion Probabilistic Models) learns the distribution of the training data. It tries to produce real images that match the data distribution.
 
-![image.png](/images/nb/6-evaluating-debugging/3-2.png)
+![image.png](/images/nb/6-evaluating-debugging/3-2.webp)
 The neural network learns to predict the noise. It truly learns the non-noise distribution.
 For each image, sample a random time step (noise level) so training is more stable. At each time step, sample random noise once. In the end, every noise added is a standard Gaussian distribution.
 
@@ -38,7 +36,7 @@ For each image, sample a random time step (noise level) so training is more stab
 wandb.login(anonymous="allow")
 ```
 
-![image.png](/images/nb/6-evaluating-debugging/3-3.png)
+![image.png](/images/nb/6-evaluating-debugging/3-3.webp)
 Use the API key of your wb account to connect to the wb website.
 
 ```python
@@ -180,9 +178,9 @@ wandb.finish()
 
 In the end, you can see on wb how DDPM samples over different time steps and finally produces a realistic image.
 
-![image.png](/images/nb/6-evaluating-debugging/3-4.png)
-![image.png](/images/nb/6-evaluating-debugging/3-5.png)
-![image.png](/images/nb/6-evaluating-debugging/3-6.png)
-![image.png](/images/nb/6-evaluating-debugging/3-7.png)
-![image.png](/images/nb/6-evaluating-debugging/3-8.png)
+![image.png](/images/nb/6-evaluating-debugging/3-4.webp)
+![image.png](/images/nb/6-evaluating-debugging/3-5.webp)
+![image.png](/images/nb/6-evaluating-debugging/3-6.webp)
+![image.png](/images/nb/6-evaluating-debugging/3-7.webp)
+![image.png](/images/nb/6-evaluating-debugging/3-8.webp)
 Log in to the wb website to see the visualization of the training.

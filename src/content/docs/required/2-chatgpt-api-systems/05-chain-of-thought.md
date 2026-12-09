@@ -3,7 +3,7 @@ title: "Chapter 5: Chain of Thought Reasoning"
 description: "How to design chain of thought prompts so a language model reasons step by step before it answers."
 ---
 
-# Chapter 5: Process input - chain of thought reasoning
+## Chapter 5: Process input - chain of thought reasoning
 
 Sometimes a language model needs detailed step-by-step reasoning to answer a specific question. If it rushes to a conclusion, it may make an error in the reasoning chain. So we can use **chain of thought reasoning**. In the query we clearly ask the model to give a series of related reasoning steps first, think deeply, then give the final answer. This is closer to how a human solves a problem.
 

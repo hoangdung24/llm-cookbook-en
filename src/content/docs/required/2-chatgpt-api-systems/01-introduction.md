@@ -1,9 +1,7 @@
 ---
-title: "Chapter 1: Introduction"
+title: "ChatGPT API Systems: Chapter 1: Introduction"
 description: "What this course covers: best practices for building real systems on top of the ChatGPT API."
 ---
-
-# Chapter 1: Introduction
 
 Welcome to "Part 2: Building a question-answering system with ChatGPT"!
 

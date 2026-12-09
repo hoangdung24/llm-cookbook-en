@@ -3,8 +3,6 @@ title: "Chapter 7: Agents"
 description: "How agents use tools, built-in and custom, to add calculation, reasoning, and retrieval to a model."
 ---
 
-# Chapter 7: Agents
-
 Large language models (LLMs) are very powerful, but they lack specific abilities that the "dumbest" computer program handles easily. LLMs are weak at logical reasoning, calculation, and retrieving external information, in contrast to the simplest computer programs. For example, a language model cannot answer a simple calculation question exactly, and when asked about a recent event, its answer may be out of date or wrong, because it cannot get the newest information. This is because current language models rely only on their pretraining data and are "disconnected" from the outside world. To beat this weak point, the `LangChain` framework gives the solution `"Agent"`.
 
 **An agent is an external module for a language model. It can provide calculation, logic, retrieval, and other support, so the language model gets an unusually strong superpower for reasoning and gathering information**.

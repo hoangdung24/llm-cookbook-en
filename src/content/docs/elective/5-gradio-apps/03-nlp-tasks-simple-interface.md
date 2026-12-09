@@ -3,7 +3,7 @@ title: "Chapter 3: NLP tasks with a simple interface"
 description: "This chapter shows how to build Gradio interfaces for text summarization and named entity recognition."
 ---
 
-# Chapter 3: NLP tasks with a simple interface 🗞️
+## Chapter 3: NLP tasks with a simple interface 🗞️
 
 Load the HF API key and the related Python libraries.
 
@@ -126,7 +126,7 @@ demo = gr.Interface(fn=summarize, inputs="text", outputs="text")
 demo.launch()
 ```
 
-![image.png](/images/nb/5-gradio-apps/3-1.png)
+![image.png](/images/nb/5-gradio-apps/3-1.webp)
 
 You can also add 'demo.launch(share=True)' to create a public link to share with friends.
 
@@ -162,7 +162,7 @@ demo = gr.Interface(
 demo.launch(share=True)
 ```
 
-![image.png](/images/nb/5-gradio-apps/3-2.png)
+![image.png](/images/nb/5-gradio-apps/3-2.webp)
 
 ## 3. Build a named entity recognition application
 
@@ -233,7 +233,7 @@ demo = gr.Interface(
 demo.launch(share=True)
 ```
 
-![image.png](/images/nb/5-gradio-apps/3-3.png)
+![image.png](/images/nb/5-gradio-apps/3-3.webp)
 
 ### 3.2 Add a helper function to merge tokens
 
@@ -280,7 +280,7 @@ demo = gr.Interface(
 demo.launch(share=True)
 ```
 
-![image.png](/images/nb/5-gradio-apps/3-4.png)
+![image.png](/images/nb/5-gradio-apps/3-4.webp)
 
 ```python
 gr.close_all()

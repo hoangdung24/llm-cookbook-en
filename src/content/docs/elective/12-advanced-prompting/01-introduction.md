@@ -1,9 +1,7 @@
 ---
-title: "Chapter 1: Introduction"
+title: "Advanced Prompting: Chapter 1: Introduction"
 description: "This chapter introduces the course on advanced prompting methods, with theory and code for each technique."
 ---
-
-# Chapter 1: Introduction
 
 👨‍💻👨‍💻 Contributors: Zeng Haolong (prospective Datawhale member) and Zou Yuheng (Datawhale member).
 

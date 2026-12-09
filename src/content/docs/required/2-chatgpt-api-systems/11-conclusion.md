@@ -1,9 +1,7 @@
 ---
-title: "Chapter 11: Conclusion"
+title: "ChatGPT API Systems: Chapter 11: Conclusion"
 description: "A recap of the full flow for building a ChatGPT system, from input checks to evaluation."
 ---
-
-# Chapter 11: Conclusion
 
 **Congratulations on finishing Unit 2 of this book!**
 

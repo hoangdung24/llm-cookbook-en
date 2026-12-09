@@ -3,7 +3,7 @@ title: "Chapter 2: Image captioning app"
 description: "This chapter shows how to build a Gradio image captioning app and how to connect it to a vision model."
 ---
 
-# Chapter 2: Image captioning app 🖼️📝
+## Chapter 2: Image captioning app 🖼️📝
 
 Load the HF API key and the related Python libraries.
 
@@ -315,7 +315,7 @@ demo = gr.Interface(
 demo.launch(share=True)
 ```
 
-![image.png](/images/nb/5-gradio-apps/2-1.png)
+![image.png](/images/nb/5-gradio-apps/2-1.webp)
 
 ```python
 gr.close_all()

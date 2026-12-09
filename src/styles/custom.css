@@ -1,5 +1,7 @@
-/* KaTeX styles for math rendered by remark-math + rehype-katex. */
-@import 'katex/dist/katex.min.css';
+/* KaTeX styles live in src/components/Head.astro, which links them as an
+   external stylesheet. Keeping them out of this file stops the ~83KB
+   stylesheet from being inlined into every page load; the cached external
+   file is shared across all pages instead. */
 
 /* Mulish, Latin subset only.
    Referenced directly from the Fontsource package so the build ships one

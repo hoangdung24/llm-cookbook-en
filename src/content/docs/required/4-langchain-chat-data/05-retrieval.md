@@ -3,8 +3,6 @@ title: "Chapter 5: Retrieval"
 description: "Improve retrieval with MMR, metadata filters, self query, and compression."
 ---
 
-# Chapter 5: Retrieval
-
 When you build a retrieval augmented generation (RAG) system, information retrieval is the core part. The retrieval module analyzes the user query, finds the related documents or paragraphs in the knowledge base quickly, and gives information support to the language generation. **Retrieval means searching the vector database for document content related to the user question.** When we access and query a vector database, we may use these techniques:
 
 - Basic semantic similarity
@@ -12,7 +10,7 @@ When you build a retrieval augmented generation (RAG) system, information retrie
 - Filter on metadata
 - LLM aided retrieval
 
-![](/images/docs/C4/Retrieval.png)
+![Figure 4.5.1 Retrieval techniques](/images/docs/C4/Retrieval.webp)
 
 <div align='center'> Figure 4.5.1 Retrieval techniques </div>
 
@@ -93,7 +91,7 @@ We can now see that the vector database returned 2 documents. They are the first
 
 The maximum marginal relevance model (MMR, Maximal Marginal Relevance) is a common algorithm for diversity in retrieval.
 
-![](/images/docs/C4/MMR_algorithm.png)
+![Figure 4.5.2 MMR](/images/docs/C4/MMR_algorithm.webp)
 
 <div align='center'> Figure 4.5.2 MMR </div>
 
@@ -227,7 +225,7 @@ If you master the technique of automatic filtering with a language model, you ca
 
 Its principle is in the figure below:
 
-![](/images/docs/C4/LLM%20Aided%20Retrieval.png)
+![Figure 4.5.3 Self query extraction](/images/docs/C4/LLM%20Aided%20Retrieval.webp)
 
 <div align='center'> Figure 4.5.3 Self query extraction </div>
 
@@ -299,7 +297,7 @@ for d in docs_chinese:
 
 When you use vector retrieval to get related documents, returning the whole document piece can waste resources, because only a small part of the document is actually related. To improve this, LangChain gives a "`compression`" retrieval method. Its principle is this: **first use standard vector retrieval to get candidate documents, then use a language model to compress those documents by the meaning of the query, and keep only the part related to the question**. For example, for the query "蘑菇的营养价值" (the nutritional value of mushrooms), retrieval may return a whole long document about mushrooms. After compression, it extracts only the sentences in the document related to "营养价值" (nutritional value).
 
-![](/images/docs/C4/Compression.png)
+![Figure 4.5.4 Compression](/images/docs/C4/Compression.webp)
 
 <div align='center'> Figure 4.5.4 Compression </div>
 

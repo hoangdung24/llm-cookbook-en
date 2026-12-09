@@ -3,7 +3,7 @@ title: "Course 1 overview: Prompt Engineering for Developers"
 description: "An introduction to prompt engineering for developers, and a guide to the chapters in this course."
 ---
 
-# Course 1: Prompt Engineering for Developers
+## Course 1: Prompt Engineering for Developers
 
 A prompt is an input form or template that NLP researchers first designed for specific tasks. After ChatGPT started the new era of large language models, the word "prompt" became the name for the input we send to a model. In general, **we call the input to the model the Prompt, and we call the output from the model the Completion**.
 

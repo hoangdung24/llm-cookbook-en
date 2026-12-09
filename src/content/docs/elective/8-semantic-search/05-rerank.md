@@ -3,8 +3,6 @@ title: "Chapter 5: Rerank"
 description: "Use a rerank model to improve keyword and dense retrieval, and learn how to evaluate search systems."
 ---
 
-# Chapter 5: Rerank
-
  - [1. Set up the environment](#one)
  - [2. Dense retrieval](#two)
      - [2.1 The limits of dense retrieval](#two-one)
@@ -117,13 +115,13 @@ Suppose the query question is "What is the capital of Canada?", and the possible
 
 - The capital of Ontario is Toronto: this is correct, but it also fails to answer the question.
 
-![Dense Retrieval is also not perfect](/images/elective-8/5-1.png)
+![Dense Retrieval is also not perfect](/images/elective-8/5-1.webp)
 
 What happens during dense retrieval?
 
 Suppose the distribution of the five sentences in the embedding space is as the figure shows. Dense retrieval generates an embedding for the query, then returns the content closest to it, that is, "The capital of Ontario is Toronto". Dense retrieval values **semantic similarity**, so it returns the content most similar to the question. But this may not be the correct answer. It may not even be a true statement. It is only a sentence close in meaning to the question. So dense retrieval can return something that is not the answer. How do we fix this? This is where rerank helps.
 
-![rerank](/images/elective-8/5-2.png)
+![rerank](/images/elective-8/5-2.webp)
 
 Suppose the query is "What is the capital of Canada". At this time we have 10 possible answers, and some are related to the question while others are not. So when we use dense retrieval, it gives us the five answers most similar to the query, that is, the five pieces of content most similar to the query. Suppose the returned content is the green sentences. Now we have five sentences very close to the query, but we do not know which one is the correct answer. This is where Rerank helps.
 
@@ -131,7 +129,7 @@ The rerank model gives each query-result pair a relevance score. It tells you ho
 
 ### 2.2 How the rerank model is trained
 
-![rerank_training](/images/elective-8/5-3.png)
+![rerank_training](/images/elective-8/5-3.webp)
 
 Training a rerank model needs a large number of high-quality samples. These samples include responses or documents that are highly relevant to the query. The training goal is to make the model give a high relevance score. At the same time, we also provide some wrong query responses as samples. These responses may not fully match the query. They may be close but not correct, or they may be a document that does not match the query. We train the model to give a high score to a good query response and a low score to a poor query response. In this way we get a rerank model that assigns relevance. When the query and the response are highly relevant, the model gives a high score.
 
@@ -346,7 +344,7 @@ Rerank helps us decide which of the answers that appear in dense retrieval is th
 
 ### 4.2 Evaluate the search system
 
-![](/images/elective-8/5-4.png)
+![Search system evaluation results](/images/elective-8/5-4.webp)
 
 Now that we have all these search systems, you may wonder how to evaluate them. There are several [evaluation methods](https://zhuanlan.zhihu.com/p/351986117), such as:
 

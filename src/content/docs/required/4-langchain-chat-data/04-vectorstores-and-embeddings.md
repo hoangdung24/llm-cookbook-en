@@ -3,11 +3,9 @@ title: "Chapter 4: Vector stores and embeddings"
 description: "Turn document chunks into embeddings, store them in Chroma, and run similarity search."
 ---
 
-# Chapter 4: Vector stores and embeddings
-
 Let us review the whole work flow of retrieval augmented generation (RAG):
 
-![overview.jpeg](/images/docs/C4/overview.png)
+![overview.jpeg](/images/docs/C4/overview.webp)
 
 <div align='center'> Figure 4.4 The whole retrieval augmented generation flow </div>
 

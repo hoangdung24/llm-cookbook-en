@@ -1,9 +1,7 @@
 ---
-title: "Chapter 1: Introduction"
+title: "Prompt Engineering: Chapter 1: Introduction"
 description: "An introduction to the course, and an explanation of the two types of large language models."
 ---
-
-# Chapter 1: Introduction
 
 Welcome to the **Prompt Engineering for Developers** part. This part is based on **Andrew Ng's course *Prompt Engineering for Developer***. The course is taught by **Andrew Ng** together with **Isa Fulford**, a member of the OpenAI technical team. Isa developed the popular ChatGPT retrieval plugin, and she did a lot to teach how people use LLM (Large Language Model) technology in products. She also helped write the OpenAI cookbook, which teaches people to use prompts. In this module, we share the best practices and skills for using prompts to develop LLM applications.
 

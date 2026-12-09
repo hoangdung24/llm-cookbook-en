@@ -3,8 +3,6 @@ title: "Chapter 5: Inferring"
 description: "How to infer sentiment, extract information, and find topics in product reviews and news articles."
 ---
 
-# Chapter 5: Inferring
-
 In this chapter, we use a story to show you how to infer sentiment and topics from product reviews and news articles.
 
 First, imagine you are a data analyst at a startup. Your task is to extract the key sentiment and topics from many product reviews and news articles. These tasks include label extraction, entity extraction, and understanding the sentiment of a text. In a traditional machine learning workflow, you must collect a labeled dataset, train a model, and decide how to deploy the model to the cloud and run inference. This way may give a good result, but the full process takes a lot of time and effort. Also, each task, such as sentiment analysis or entity extraction, needs its own trained and deployed model.

@@ -1,9 +1,7 @@
 ---
-title: "Chapter 8: Summary"
+title: "LangChain: Chat with Your Data: Chapter 8: Summary"
 description: "A quick review of the whole course, from loading documents to building a chat bot."
 ---
-
-# Chapter 8: Summary
 
 Let us quickly review the main points of this part:
 

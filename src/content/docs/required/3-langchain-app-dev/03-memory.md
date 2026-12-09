@@ -3,8 +3,6 @@ title: "Chapter 3: Memory"
 description: "How LangChain memory types keep conversation history so a model can hold a continuous dialogue."
 ---
 
-# Chapter 3: Memory
-
 When you interact with a language model, you may have noticed a key problem: it does not remember what you said before. This is a big challenge when we build applications such as chatbots, because the conversation seems to lack real continuity. So in this section we introduce the Memory module in LangChain. It shows how to embed earlier conversation into the language model, so the model can hold a continuous dialogue.
 
 When you use the Memory module in LangChain, it is made to save, organize, and track the whole conversation history. This gives continuous context for the interaction between the user and the model.

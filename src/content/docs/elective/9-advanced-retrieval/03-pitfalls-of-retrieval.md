@@ -3,8 +3,6 @@ title: "Chapter 3: Pitfalls of retrieval"
 description: "Why simple vector retrieval sometimes fails, shown with UMAP visualizations of distractors and irrelevant results."
 ---
 
-# Chapter 3: Pitfalls of retrieval
-
 ## Contents
 - [ 3.1 - Visualization techniques](#31)
 - [ 3.2 - Similarity and distractors](#32)

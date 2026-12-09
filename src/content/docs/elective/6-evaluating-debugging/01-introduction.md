@@ -1,9 +1,9 @@
 ---
-title: "Chapter 1: Introduction"
+title: "Evaluating and Debugging: Chapter 1: Introduction"
 description: "Overview of the course on tracking, evaluating, and debugging generative AI models with Weights & Biases."
 ---
 
-# Evaluating and Debugging Generative AI
+## Evaluating and Debugging Generative AI
 
 ## Introduction
 

@@ -1,9 +1,9 @@
 ---
-title: "Chapter 1: Introduction"
+title: "Advanced Retrieval: Chapter 1: Introduction"
 description: "Welcome to Advanced Retrieval for AI with Chroma, and an overview of the course topics."
 ---
 
-# Advanced Retrieval Techniques with Chroma
+## Advanced Retrieval Techniques with Chroma
 
 ## Introduction
 

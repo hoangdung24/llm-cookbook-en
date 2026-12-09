@@ -3,7 +3,7 @@ title: "Chapter 4: Moderation"
 description: "How to use the Moderation API to review user input and how to detect prompt injection."
 ---
 
-# Chapter 4: Check input - moderation
+## Chapter 4: Check input - moderation
 
 If you build a system that takes user input, it is very important that users use the system responsibly and do not abuse it. This chapter presents several strategies for that goal. We learn how to use the OpenAI Moderation API for content review, and how to use different prompts to detect prompt injection.
 

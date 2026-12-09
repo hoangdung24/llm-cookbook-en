@@ -3,7 +3,7 @@ title: "Chapter 8: End-to-End Evaluation System"
 description: "Build a full question-answering system with input checks, a friendly UI, and a final model self-check."
 ---
 
-# Chapter 8: Build an end-to-end question-answering system with evaluation
+## Chapter 8: Build an end-to-end question-answering system with evaluation
 
 In this chapter we build a full question-answering system with an integrated evaluation step. This system brings together what we learned in the last chapters and adds an evaluation step. Here is the core flow of the system:
 
@@ -258,7 +258,7 @@ dashboard
 
 The figure below shows the question-answering system running:
 
-![](/images/docs/C2/ch8-example.png)
+![The question-answering system running](/images/docs/C2/ch8-example.webp)
 
 By watching how the question-answering system answers more inputs, you can change the steps and raise the overall performance of the system.
 

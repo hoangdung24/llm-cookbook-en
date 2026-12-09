@@ -3,8 +3,6 @@ title: "Chapter 3: Splitting"
 description: "Split documents with character, token, and Markdown splitters, and learn the tradeoffs."
 ---
 
-# Chapter 3: Splitting
-
 In the last chapter, we discussed how to load documents into a standard format. Now we talk about how to split them into smaller chunks. This sounds simple, but there are many subtle points that affect later work.
 
 ## 1. Why split documents
@@ -17,7 +15,7 @@ In the last chapter, we discussed how to load documents into a standard format. 
 
 Note that document splitting has benefits, but it can also lose some context information, especially near the split points. So how to split documents is a tradeoff.
 
-![image.png](/images/docs/C4/document-splitting.png)
+![image.png](/images/docs/C4/document-splitting.webp)
 
 <div align='center'> Figure 4.3.1 The purpose of document splitting</div>
 
@@ -26,7 +24,7 @@ If you split text by a single character only, the text easily loses its meaning.
 ## 2. Ways to split documents
 Every text splitter in Langchain splits by chunk_size and chunk_overlap.
 
-![image.png](/images/docs/C4/example-splitter.png)
+![image.png](/images/docs/C4/example-splitter.webp)
 
 <div align='center'> Figure 4.3.2 Document splitting example </div>
 
@@ -34,7 +32,7 @@ Every text splitter in Langchain splits by chunk_size and chunk_overlap.
 
 * chunk_overlap is the number of characters shared between two chunks. It keeps the context continuous, so the split does not lose context information
 
-![image.png](/images/docs/C4/types-of-splitters.png)
+![image.png](/images/docs/C4/types-of-splitters.webp)
 
 <div align='center'> Figure 4.3.3 Document splitting tools </div>
 

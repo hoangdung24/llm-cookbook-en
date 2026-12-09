@@ -3,7 +3,7 @@ title: "Appendix: Set the OpenAI API key"
 description: "Steps to get an OpenAI API key and load it from a .env file."
 ---
 
-# 1. Set the OpenAI API key
+## 1. Set the OpenAI API key
 
 Log in to your [OpenAI account](https://platform.openai.com/account/api-keys) to get an API key. Then set it as an environment variable.
 

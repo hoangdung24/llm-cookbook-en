@@ -3,8 +3,6 @@ title: "Chapter 2: OpenAI Function Calling"
 description: "How the OpenAI function calling feature works, and how to control when the model calls a function."
 ---
 
-# Chapter 2: OpenAI Function Calling
-
 This chapter introduces a new feature of the OpenAI API. In recent months, OpenAI fine-tuned some new models: `gpt-3.5-turbo-0613` and `gpt-4-0613`.
 
 Suppose we have a tool function that is needed in some specific cases. After fine-tuning, these models can take a new parameter. The model uses this new parameter to decide automatically whether to call the tool function. If it decides to call it, the model returns the tool function and the matching input arguments.

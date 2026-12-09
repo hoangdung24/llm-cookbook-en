@@ -3,8 +3,6 @@ title: "Chapter 2: Overview of embeddings-based retrieval"
 description: "How an embeddings-based retrieval system works with an LLM, and a first full RAG pipeline."
 ---
 
-# Chapter 2: Overview of embeddings-based retrieval
-
 ## 1. Notebook notes
 
 - While the notebook runs, many warnings may appear. This is normal and does not affect the results. You can ignore them.
@@ -24,7 +22,7 @@ Finally, the query request and the relevant documents go to the LLM together. Th
 
 In other words, the process is like an open-book exam. RAG looks up the answer in a book to respond to a question. The LLM then gives a combined answer from the question and the RAG reference answer.
 
-![5ce8f7ab80d2edf5dc5111c4b5f498c.png](/images/elective-9/RAG运行原理图.png)
+![5ce8f7ab80d2edf5dc5111c4b5f498c.png](/images/elective-9/RAG运行原理图.webp)
 
 ## 2.2 System implementation
 

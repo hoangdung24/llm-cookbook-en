@@ -3,7 +3,7 @@ title: "Chapter 3: The RAG triad of metrics"
 description: "This chapter explains and implements the three RAG evaluation metrics: answer relevance, context relevance, and groundedness."
 ---
 
-# Chapter 3: RAG application evaluation metrics
+## Chapter 3: RAG application evaluation metrics
 
 ## 1. Introduction
 This chapter covers three metrics that are common in RAG application evaluation:
@@ -11,7 +11,7 @@ This chapter covers three metrics that are common in RAG application evaluation:
 2. Context relevance: measures whether the context recalled by the RAG system relates to the question.
 3. Groundness: measures whether the output of the RAG system is based on the recalled context.
 
-<img src="/images/elective-10/ch03_traid.jpg" width="500">
+<img src="/images/elective-10/ch03_traid.jpg" width="500" alt="The RAG triad: context relevance, answer relevance, and groundedness">
 
 First, install the evaluation framework that this course needs. If it is already installed, you can skip this step.
 
@@ -180,7 +180,7 @@ output_en.metadata
 ## 2. Feedback functions
 A feedback function measures the relationship between the question, the context, and the answer in a RAG system. In a RAG system, a feedback function is usually a metric for an evaluation model. It measures the performance of different parts of the RAG system. In this tutorial, the main ones are answer relevance, context relevance, and groundness.
 
-<img src="/images/elective-10/ch03_feedback.jpg" width="500">
+<img src="/images/elective-10/ch03_feedback.jpg" width="500" alt="A feedback function relating the question, the context, and the answer">
 
 ```python
 import nest_asyncio
@@ -200,11 +200,11 @@ provider = fOpenAI()
 ### 2.1 Answer Relevance
 Answer relevance measures whether the output of the RAG system relates to the question.
 
-<img src="/images/elective-10/ch03_answer_rele.jpg" width="500">
+<img src="/images/elective-10/ch03_answer_rele.jpg" width="500" alt="Answer relevance: the output relates to the question">
 
 The feedback function for answer relevance has this structure:
 
-<img src="/images/elective-10/ch03_structure_answer.jpg" width="500">
+<img src="/images/elective-10/ch03_structure_answer.jpg" width="500" alt="Structure of the answer relevance feedback function">
 
 Here you can use the ready-made Feedback function. All you need to do is specify the evaluation method, the name, and the target of the evaluation.
 
@@ -223,11 +223,11 @@ f_qa_relevance = Feedback(
 ### 2.2 Context Relevance
 Context relevance measures whether the context recalled by the RAG system relates to the question.
 
-<img src="/images/elective-10/ch03_context_rele.jpg" width=500>
+<img src="/images/elective-10/ch03_context_rele.jpg" width="500" alt="Context relevance: the retrieved context relates to the question">
 
 Its feedback function has this structure:
 
-<img src="/images/elective-10/ch03_structure_context.jpg" width=500>
+<img src="/images/elective-10/ch03_structure_context.jpg" width="500" alt="Structure of the context relevance feedback function">
 
 ```python
 from trulens_eval import TruLlama
@@ -299,7 +299,7 @@ Human scoring gives the most accurate evaluation results, but it costs more. In 
 In this tutorial, gpt-3.5-turbo evaluates the RAG system.
 The benefit of this method is that it evaluates the RAG system quickly and at low cost. However, its results may be less accurate than human scoring.
 
-<img src="/images/elective-10/ch03_bench.jpg" width="500">
+<img src="/images/elective-10/ch03_bench.jpg" width="500" alt="Comparing human scoring with automatic gpt-3.5-turbo evaluation of the RAG system">
 
 Below is the implementation of the whole RAG system evaluation flow.
 

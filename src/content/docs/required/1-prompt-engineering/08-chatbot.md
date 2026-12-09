@@ -3,8 +3,6 @@ title: "Chapter 8: Chatbot"
 description: "How to build a custom chatbot with a system message, chat context, and a pizza ordering bot example."
 ---
 
-# Chapter 8: Chatbot
-
 One exciting possibility that a large language model gives us is that we can build custom chatbots with very little work. In this chapter, we show you how to use a conversation format to have a deep talk with a chatbot that has a custom character (or is built for a specific task or behavior).
 
 A chat model such as ChatGPT takes a series of messages as input and returns one model-generated message as output. This chat format was first designed for simple multi-turn talks. But from our earlier chapters, we know it is also useful for **single-turn tasks** that do not involve any conversation.
@@ -253,7 +251,7 @@ dashboard
 
 If you run the code above, you get an ordering bot. The figure below shows a full ordering flow:
 
-![image.png](/images/docs/C1/Chatbot-pizza-cn.png)
+![image.png](/images/docs/C1/Chatbot-pizza-cn.webp)
 
 <div align=center>Figure 1.8 Chatbot</div>
 

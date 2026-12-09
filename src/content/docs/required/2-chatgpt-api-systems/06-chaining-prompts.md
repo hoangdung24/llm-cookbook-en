@@ -3,7 +3,7 @@ title: "Chapter 6: Chaining Prompts"
 description: "How to split a complex task into several simple prompts and chain them into one flow."
 ---
 
-# Chapter 6: Process input - chaining
+## Chapter 6: Process input - chaining
 
 Prompt chaining is a strategy that splits a complex task into several simple prompts. In this chapter we learn how to split a complex task into a series of simple subtasks with prompt chaining. You may ask: if we can finish everything in one chain of thought pass, why split the task into several prompts?
 

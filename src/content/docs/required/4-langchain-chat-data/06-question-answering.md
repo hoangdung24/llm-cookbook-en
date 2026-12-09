@@ -3,11 +3,9 @@ title: "Chapter 6: Question answering"
 description: "Build retrieval QA chains with stuff, MapReduce, and Refine, and see how each one behaves."
 ---
 
-# Chapter 6: Question answering
-
 To build the feature that chats with external data, Langchain goes through these 5 stages: Document Loading -> Splitting -> Storage -> Retrieval -> Output, as in the figure below:
 
-![](/images/docs/C4/overview.png)
+![Figure 4.6.1 The whole flow to access personal data](/images/docs/C4/overview.webp)
 
 <div align='center'> Figure 4.6.1 The whole flow to access personal data </div>
 
@@ -64,7 +62,7 @@ len(docs)
 
 With LangChain, we can build a retrieval QA chain that answers questions with GPT3.5. This is a method that answers a question through a retrieval step. We can create it by passing a language model and a vector database as the retriever. Then we can call it with a question as the query, and get an answer.
 
-![](/images/docs/C4/RetrievalQA_chain.png)
+![Figure 4.6.2 The retrieval QA chain](/images/docs/C4/RetrievalQA_chain.webp)
 
 <div align='center'> Figure 4.6.2 The retrieval QA chain </div>
 
@@ -100,7 +98,7 @@ After we get the documents related to the question, we must put the documents an
 - Refine lets the model ask for information on its own.
 - MapRerank adjusts the document order by the question answering quality.
 
-![](/images/docs/C4/3_additional_methods.png)
+![Figure 4.6.3 Three other strategies](/images/docs/C4/3_additional_methods.webp)
 
 <div align='center'> Figure 4.6.3 Three other strategies </div>
 

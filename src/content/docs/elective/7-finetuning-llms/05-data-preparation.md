@@ -3,8 +3,6 @@ title: "Chapter 5: Data Preparation"
 description: "Key factors for training data and the steps to tokenize, pad, truncate, and split a dataset."
 ---
 
-# Chapter 5: Data Preparation
-
  - [1. Key factors for preparing training data](#1-key-factors-for-preparing-training-data)
  - [2. Data processing steps](#2-data-processing-steps)
      - [2.1 Text tokenization](#2.1-text-tokenization)
@@ -55,7 +53,7 @@ When you use the same tokenizer to decode a token, it is restored to the origina
 
 Every model is tied to a specific tokenizer and is trained with it. If you choose the wrong tokenizer, the model will treat different numbers as different letter sets and words, which leads to confusion and wrong results. So using the correct tokenizer is crucial.
 
-![tokenizing.png](/images/tokenizing.png)
+![tokenizing.png](/images/tokenizing.webp)
 
 ```python
 import pandas as pd

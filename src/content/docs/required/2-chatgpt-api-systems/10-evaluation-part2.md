@@ -3,7 +3,7 @@ title: "Chapter 10: Evaluation, Part 2"
 description: "How to evaluate a question-answering system when there is no single simple correct answer."
 ---
 
-# Chapter 10: Evaluation, part 2 - when a simple correct answer does not exist
+## Chapter 10: Evaluation, part 2 - when a simple correct answer does not exist
 
 In the last chapter we explored how to evaluate the performance of an LLM model **when there is a clear correct answer**. We also learned to write a function that validates whether the LLM classified and listed the products correctly.
 

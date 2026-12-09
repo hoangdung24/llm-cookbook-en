@@ -17,7 +17,7 @@ The official site is slow in some regions. You can install
 Tsinghua mirror.
 
 <p align="center">
-  <img src="/images/docs/C0/Anaconda-file-list.png" width="1000" alt="Anaconda download list">
+  <img src="/images/docs/C0/Anaconda-file-list.webp" width="1000" alt="Anaconda download list">
 </p>
 
 Download the version for your system and install it. If you already have
@@ -72,14 +72,14 @@ account. Log in at the [OpenAI website](https://openai.com/). The page looks
 like this after you log in:
 
 <p align="center">
-  <img src="/images/docs/C0/openai-choose.png" width="1000" alt="Select API after login on the OpenAI website">
+  <img src="/images/docs/C0/openai-choose.webp" width="1000" alt="Select API after login on the OpenAI website">
 </p>
 
 Select `API`, then click the avatar in the top right corner and select
 `View API keys`:
 
 <p align="center">
-  <img src="/images/docs/C0/openai-get-key.png" width="1000" alt="Get a key on the OpenAI website">
+  <img src="/images/docs/C0/openai-get-key.webp" width="1000" alt="Get a key on the OpenAI website">
 </p>
 
 Click the `Create new secret key` button to create an OpenAI API key. Copy the

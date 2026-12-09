@@ -3,8 +3,6 @@ title: "Chapter 3: Embeddings"
 description: "Learn word, sentence, and article embeddings, and how they map similar meanings to nearby points."
 ---
 
-# Chapter 3: Embeddings
-
 In this chapter, we will learn embeddings. You can think of embeddings as a vector representation of text that a computer handles more easily. They usually turn a discrete, high-dimensional data representation (such as a word, a sentence, or a document) into a continuous, low-dimensional vector representation.
 
 The purpose of embeddings is to capture the semantic and grammatical relations between data points, so that similar data points are closer in the embedding space. For example, in natural language processing, you can use Word Embeddings to map words into a continuous vector space, so that words with similar meaning are closer in the embedding space. This property also makes them one of the most important parts of an LLM (large language model).
@@ -68,7 +66,7 @@ Let us first learn what embeddings are.
 Here we have a grid with a horizontal axis, a vertical axis, and coordinate values. We can see a group of words on this grid.
 If you want to put words in the right place, where do you put the word "apple" (in Chinese: "苹果")?
 
-![Alt text](/images/elective-8/3-1.png)
+![Alt text](/images/elective-8/3-1.webp)
 
 As you can see in this grid, similar words are grouped together.
 So in the upper left there is soccer, basketball, and table tennis. In the lower left there is house, building, and castle. In the lower right there is vehicle, such as bicycle and car. In the upper right there is fruit.
@@ -151,7 +149,7 @@ print(word_1[:10])
 
 You can use embeddings not only for words, but also for longer text pieces. In fact, they can be very long text pieces.
 
-![Alt text](/images/elective-8/3-2.png)
+![Alt text](/images/elective-8/3-2.webp)
 
 In this example, we have embeddings for some sentences.
 Now these sentences are turned into a vector, or a list of numbers.
@@ -248,7 +246,7 @@ chart = umap_plot(sentences, emb)
 chart.interactive()
 ```
 
-![Alt text](/images/elective-8/3-3.png)
+![Alt text](/images/elective-8/3-3.webp)
 
 This figure gives eight points, and each point represents one sentence in our dataset. If you put the mouse on a point, it shows which sentence the point represents.
 
@@ -272,7 +270,7 @@ wiki_articles = pd.read_pickle('wikipedia.pkl')
 wiki_articles[['title','text','emb']]
 ```
 
-![Alt text](/images/elective-8/3-4.png)
+![Alt text](/images/elective-8/3-4.webp)
 
 We will import the Numpy library and a function that helps us visualize this figure, which is very similar to the earlier figure.
 We reduce it to two dimensions so that we can observe it.
@@ -296,6 +294,6 @@ chart.interactive()
 
 If you put the mouse on a point in the figure, it shows the content of the article. You can observe that similar articles are in similar positions.
 
-![Alt text](/images/elective-8/3-5.png)
+![Alt text](/images/elective-8/3-5.webp)
 
 That is the content about embeddings.

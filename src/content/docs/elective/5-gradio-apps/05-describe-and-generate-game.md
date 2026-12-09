@@ -3,7 +3,7 @@ title: "Chapter 5: Describe and generate game"
 description: "This chapter combines image captioning and image generation into a simple Gradio describe-and-generate game."
 ---
 
-# Chapter 5: Describe and generate game 🖍️
+## Chapter 5: Describe and generate game 🖍️
 
 ## 1. Background
 
@@ -104,7 +104,7 @@ gr.close_all()
 demo.launch(share=True, server_port=int(os.environ['PORT1']))
 ```
 
-![ch06_5_1_Describe.png](/images/nb/5-gradio-apps/5-1.png)
+![ch06_5_1_Describe.png](/images/nb/5-gradio-apps/5-1.webp)
 
 ### 4.2 Step 2: add image generation
 
@@ -125,7 +125,7 @@ gr.close_all()
 demo.launch(share=True, server_port=int(os.environ['PORT2']))
 ```
 
-![ch06_5_2_Add_Generate.png](/images/nb/5-gradio-apps/5-2.png)
+![ch06_5_2_Add_Generate.png](/images/nb/5-gradio-apps/5-2.webp)
 
 ### 4.3 Merge the two steps: get an output image directly from an input image
 
@@ -150,7 +150,7 @@ gr.close_all()
 demo.launch(share=True, server_port=int(os.environ['PORT3']))
 ```
 
-![ch06_5_3_Describe_Generate.png](/images/nb/5-gradio-apps/5-3.png)
+![ch06_5_3_Describe_Generate.png](/images/nb/5-gradio-apps/5-3.webp)
 
 ```python
 gr.close_all()

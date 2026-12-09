@@ -3,8 +3,6 @@ title: "Chapter 8: Skeleton of thought"
 description: "This chapter explains skeleton of thought, which plans an answer skeleton and expands the points in parallel, with code examples."
 ---
 
-# Chapter 8: Skeleton of thought
-
 ## 1. Introduction
 ***
 
@@ -14,7 +12,7 @@ description: "This chapter explains skeleton of thought, which plans an answer s
 
 More precisely, we can guide the LLM to first build a thought skeleton. On the basis of this skeleton, the LLM can process each part in parallel, so the processing speed rises. SoT can speed up batch decoding for open-source models, and it can also speed up parallel API calls for closed-source models. Below is a diagram of skeleton of thought (SoT).
 
-![2024 ICLR SoT thought skeleton: large language models can do parallel decoding 2](/images/nb/12-advanced-prompting/8-1.png)
+![2024 ICLR SoT thought skeleton: large language models can do parallel decoding 2](/images/nb/12-advanced-prompting/8-1.webp)
 
 (1) SoT does not generate the answer in order. It generates different parts of the answer in parallel.
 
@@ -413,7 +411,7 @@ print(f"SoT生成结果-英文：\n{result_SoT_English}")
 
 - SoT has been tested on 12 recent LLMs. The results show that SoT not only greatly improves the generation speed (up to 2.39 times, which effectively lowers the LLM generation latency), but in some cases it also improves the answer quality.
 
-![Thought skeleton diagram](/images/nb/12-advanced-prompting/8-2.png)
+![Thought skeleton diagram](/images/nb/12-advanced-prompting/8-2.webp)
 
 📚 Main references:
 - ICLR 2024 - Skeleton-of-Thought: Large Language Models Can Do Parallel Decoding, https://openreview.net/forum?id=mqVgBbNCm9

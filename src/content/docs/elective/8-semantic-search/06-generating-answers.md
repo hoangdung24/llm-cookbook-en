@@ -3,8 +3,6 @@ title: "Chapter 6: Generating answers"
 description: "Combine search with an LLM to answer a question from a retrieved document, using Andrew Ng's articles."
 ---
 
-# Chapter 6: Generating answers
-
  - [1. Basic introduction](#one)
      - [1.1 Visual understanding](#one-one)
      - [1.2 The article data](#one-two)
@@ -31,23 +29,23 @@ You can fully submit this question to a large language model. These models may g
 
 Fortunately, we can get some of Professor Andrew Ng's writing. You can find a newsletter called ["The Batch"](https://www.deeplearning.ai/the-batch/) at DeepLearning AI, and a series of articles about ["How to Build a Career in AI"](https://www.deeplearning.ai/the-batch/tag/letters/).
 
-![How to Build a Career in AI.](/images/elective-8/6-1.png)
+![How to Build a Career in AI.](/images/elective-8/6-1.webp)
 
 We will use the knowledge from this course to search the content of this article and use a large language model to generate an answer.
 
 Next, let us understand this process more deeply through a visual way.
 
-![Search can help LLMs in multiple ways](/images/elective-8/6-2.png)
+![Search can help LLMs in multiple ways](/images/elective-8/6-2.webp)
 
 When we ask a large language model a question, it can generate many different answers.
 
 However, sometimes we may want it to generate an answer from a specific file or document. In this case, you can add a search component before the answer generation, to improve the generated result.
 
-![Where is the information stored?](/images/elective-8/6-3.png)
+![Where is the information stored?](/images/elective-8/6-3.webp)
 
 When you rely completely on a large language model for the answer, you are in fact using the global information stored inside it.
 
-![Search can add some context](/images/elective-8/6-4.png)
+![Search can add some context](/images/elective-8/6-4.webp)
 
 Next we will look at how to do this in code. This is our question. Let us build our text archive. For this use case, we just open these articles and copy the text. We can copy all of the content, and we can copy three of them, so this is the second article. Here we have a variable that contains the text of three articles. You can do more. This series is well worth reading. It may have seven or eight parts, but we can use three parts for this example.
 

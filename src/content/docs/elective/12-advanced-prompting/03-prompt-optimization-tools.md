@@ -3,8 +3,6 @@ title: "Chapter 3: Prompt optimization tools"
 description: "This chapter shows how to use an LLM to optimize prompts, following prompt engineering principles, with code examples."
 ---
 
-# Chapter 3: Prompt optimization tools
-
 ## 1. Introduction
 ***
 
